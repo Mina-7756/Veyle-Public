@@ -651,7 +651,11 @@
       "N Lucina",
       "Duo Lucina",
       "D Lucina",
-      "lucina8"
+      "lucina8",
+      "Resplendent Clair",
+      "Resp Clair",
+      "R Clair",
+      "Clair (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "lucy3",
@@ -848,10 +852,15 @@
       "N Lucina",
       "Duo Lucina",
       "D Lucina",
-      "lucina8"
+      "lucina8",
+      "Resplendent Clair",
+      "Resp Clair",
+      "R Clair",
+      "Clair (Resplendent)"
     ],
     "heroes": {
       "clair": "<:Blue_Lance:1124845569496584302>Clair",
+      "clairR": "<:Blue_Lance:1124845569496584302>Clair (Resplendent)",
       "lucina2": "<:Blue_Tome:1124845593211191297>Spring Lucina",
       "lucina3": "<:Red_Sword:1124846201070698536>Masked Marth",
       "lucina4": "<:Blue_Lance:1124845569496584302>Brave Lucina",
@@ -1291,7 +1300,13 @@
       "Normal Faye",
       "Normal Hortensia",
       "Arm Hortensia",
-      "Faye: Drawn Heartstring"
+      "Faye: Drawn Heartstring",
+      "Winter's Dearest",
+      "Hortensia: Winter's Dearest",
+      "Winter Hortensia",
+      "Christmas Hortensia",
+      "W Hortensia",
+      "hortensia2"
     ],
     "HARD_ALT_NAME": [
       "Valentine Efi",
@@ -1324,13 +1339,20 @@
       "faye",
       "Normal Faye",
       "Normal Hortensia",
-      "Arm Hortensia"
+      "Arm Hortensia",
+      "Winter's Dearest",
+      "Hortensia: Winter's Dearest",
+      "Winter Hortensia",
+      "Christmas Hortensia",
+      "W Hortensia",
+      "hortensia2"
     ],
     "heroes": {
       "faye": "<:Colorless_Bow:1124845636659982457>Faye",
       "faye2": "<:Colorless_Bow:1124845636659982457>Valentines Faye",
       "fayeR": "<:Colorless_Bow:1124845636659982457>Faye (Resplendent)",
-      "hortensia": "<:Colorless_Staff:1124845704444137592>Rearmed Hortensia"
+      "hortensia": "<:Colorless_Staff:1124845704444137592>Rearmed Hortensia",
+      "hortensia2": "<:Colorless_Staff:1124845704444137592>Winter Hortensia"
     },
     "name": "Amber Connor"
   },
@@ -2276,7 +2298,19 @@
       "Normal Toothpaste Chan M",
       "Base Pepsi M",
       "Base Alear M",
-      "Normal Male Colgate"
+      "Normal Male Colgate",
+      "Fickle Dragon",
+      "Xane: Fickle Dragon",
+      "Young Xane",
+      "Y Xane",
+      "Attuned Xane",
+      "xane3",
+      "Fickle Dragon",
+      "Xane: Fickle Dragon",
+      "Young Xane",
+      "Y Xane",
+      "Attuned Xane",
+      "xane3"
     ],
     "HARD_ALT_NAME": [
       "Harvest Cheney",
@@ -2315,13 +2349,26 @@
       "Legendary Alear Male",
       "xane",
       "Halloween Xane",
-      "cheney1"
+      "cheney1",
+      "Fickle Dragon",
+      "Xane: Fickle Dragon",
+      "Young Xane",
+      "Y Xane",
+      "Attuned Xane",
+      "xane3",
+      "Fickle Dragon",
+      "Xane: Fickle Dragon",
+      "Young Xane",
+      "Y Xane",
+      "Attuned Xane",
+      "xane3"
     ],
     "heroes": {
       "alear2": " <:Red_Sword:1124846201070698536>Male Alear",
       "alear4": "<:Colorless_Breath:1124845679076978798>Legendary Male Alear",
       "xane": "<:Colorless_Tome:1124845725960904734>Halloween Xane",
-      "xane2": "<:Colorless_Staff:1124845704444137592>Hatarian Xane"
+      "xane2": "<:Colorless_Staff:1124845704444137592>Hatarian Xane",
+      "xane3": "<:Blue_Tome:1124845593211191297>Young Xane"
     },
     "name": "Brandon McInnis"
   },
@@ -2639,7 +2686,12 @@
       "Harmonic Nephenee",
       "Harmonized Nephenee",
       "Fes Nephenee",
-      "nephenee3"
+      "nephenee3",
+      "In Full Bloom",
+      "Sakura: In Full Bloom",
+      "L Sakura",
+      "Legendary Sakura",
+      "sakura4"
     ],
     "HARD_ALT_NAME": [
       "est",
@@ -2831,7 +2883,12 @@
       "Harmonized Nephenee",
       "HS Nephenee",
       "Fes Nephenee",
-      "nephenee3"
+      "nephenee3",
+      "In Full Bloom",
+      "Sakura: In Full Bloom",
+      "L Sakura",
+      "Legendary Sakura",
+      "sakura4"
     ],
     "heroes": {
       "charlotte": "<:Green_Axe:1124845885277343754>Charlotte",
@@ -2851,6 +2908,7 @@
       "sakura": "<:Colorless_Staff:1124845704444137592>Sakura",
       "sakura2": "<:Colorless_Dagger:1124845658617155734>Halloween Sakura",
       "sakura3": "<:Colorless_Staff:1124845704444137592>Bath Sakura",
+      "sakura4": "<:Colorless_Staff:1124845704444137592>Legendary Sakura",
       "tiki7": "<:Blue_Breath:1124845312637403236>Harmonic Young Tiki"
     },
     "name": "Brianna Knickerbocker"
@@ -2891,7 +2949,37 @@
       "Resplendent Ayra",
       "Resp Ayra",
       "R Ayra",
-      "Ayra (Resplendent)"
+      "Ayra (Resplendent)",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3"
     ],
     "HARD_ALT_NAME": [
       "ayra",
@@ -2945,11 +3033,42 @@
       "Resplendent Ayra",
       "Resp Ayra",
       "R Ayra",
-      "Ayra (Resplendent)"
+      "Ayra (Resplendent)",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3",
+      "Supreme Astra",
+      "Ayra: Supreme Astra",
+      "Legendary Ayra",
+      "L Ayra",
+      "ayra3"
     ],
     "heroes": {
       "ayra": "<:Red_Sword:1124846201070698536>Ayra",
       "ayra2": "<:Red_Sword:1124846201070698536>Harmonic Ayra",
+      "ayra3": "<:Red_Sword:1124846201070698536>Legendary Ayra",
       "ayraR": "<:Red_Sword:1124846201070698536>Ayra (Resplendent)",
       "lute": "<:Blue_Tome:1124845593211191297>Lute",
       "lute2": "<:Blue_Tome:1124845593211191297>Summer Lute",
@@ -3278,7 +3397,21 @@
       "Orgahil Pirate",
       "Pirate Brigid",
       "Pirate Briggid",
-      "Pirate Bridget"
+      "brigid2",
+      "Pirate Bridget",
+      "Awakened Bow",
+      "Brigid: Awakened Bow",
+      "Base Brigid",
+      "Normal Brigid",
+      "Regular Brigid",
+      "Attuned Brigid",
+      "brigid1",
+      "Spring Sunrise",
+      "Eitr: Spring Sunrise",
+      "Spring Eitr",
+      "Easter Eitr",
+      "S Eitr",
+      "eitr2"
     ],
     "HARD_ALT_NAME": [
       "eyvel",
@@ -3293,9 +3426,9 @@
       "Normal Evel",
       "brigid",
       "Pirate Brigid",
-      "brigid1",
-      "bridget1",
-      "briggid1",
+      "brigid2",
+      "bridget2",
+      "briggid2",
       "Orgahil Pirate",
       "Brigid",
       "Briggid",
@@ -3305,11 +3438,26 @@
       "P Bridget",
       "Prigid",
       "Pirate Briggid",
-      "Pirate Bridget"
+      "Pirate Bridget",
+      "Awakened Bow",
+      "Brigid: Awakened Bow",
+      "Base Brigid",
+      "Normal Brigid",
+      "Regular Brigid",
+      "Attuned Brigid",
+      "brigid1",
+      "Spring Sunrise",
+      "Eitr: Spring Sunrise",
+      "Spring Eitr",
+      "Easter Eitr",
+      "S Eitr",
+      "eitr2"
     ],
     "heroes": {
-      "brigid": "<:Red_Bow:1124846280951218289>Pirate Brigid",
+      "brigid1": "<:Green_Bow:1124845936426897428>Attuned Brigid",
+      "brigid2": "<:Red_Bow:1124846280951218289>Pirate Brigid",
       "eitr": "<:Blue_Beast:1124845338688233575>Eitr",
+      "eitr2": "<:Colorless_Beast:1124845615935918110>Spring Eitr",
       "eyvel": "<:Red_Sword:1124846201070698536>Eyvel"
     },
     "name": "Caitlyn Elizabeth"
@@ -3502,7 +3650,14 @@
       "Legend Corn",
       "Legendary Male Kamui",
       "mcorrin7",
-      "corrin15"
+      "corrin15",
+      "Young Kinship",
+      "Corrin: Young Kinship",
+      "Young Corrin",
+      "Baby Corrin",
+      "Child Corrin",
+      "Y Corrin",
+      "corrin16"
     ],
     "HARD_ALT_NAME": [
       "corrin",
@@ -3766,7 +3921,14 @@
       "Legendary Corn",
       "Leg Corn",
       "Legend Corn",
-      "corrin15"
+      "corrin15",
+      "Young Kinship",
+      "Corrin: Young Kinship",
+      "Young Corrin",
+      "Baby Corrin",
+      "Child Corrin",
+      "Y Corrin",
+      "corrin16"
     ],
     "heroes": {
       "arthur": "<:Green_Axe:1124845885277343754>Fates Arthur",
@@ -3774,6 +3936,7 @@
       "corrin11": "<:Blue_Lance:1124845569496584302>Ninja Corrin",
       "corrin13": "<:Green_Breath:1124845770978361425>Halloween Male Corrin",
       "corrin15": "<:Green_Breath:1124845770978361425>Legendary Male Corrin",
+      "corrin16": "<:Blue_Breath:1124845312637403236>Young Corrin",
       "corrin4": "<:Colorless_Bow:1124845636659982457>New Year Corrin",
       "corrin5": "<:Blue_Breath:1124845312637403236>Adrift Male Corrin",
       "corrin8": "<:Blue_Breath:1124845312637403236>Fallen Male Corrin",
@@ -4906,7 +5069,17 @@
       "Resplendent Dimitri",
       "Resp Dimitri",
       "R Dimitri",
-      "Dimitri (Resplendent)"
+      "Dimitri (Resplendent)",
+      "Stargazing Lion",
+      "Dimitri: Stargazing Lion",
+      "Valentine's Dimitri",
+      "Valentines Dimitri",
+      "Valentine Dimitri",
+      "dimitri7",
+      "Resplendent Quan",
+      "Resp Quan",
+      "R Quan",
+      "Quan (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "Christmas Dimitri",
@@ -5010,7 +5183,17 @@
       "Resplendent Dimitri",
       "Resp Dimitri",
       "R Dimitri",
-      "Dimitri (Resplendent)"
+      "Dimitri (Resplendent)",
+      "Stargazing Lion",
+      "Dimitri: Stargazing Lion",
+      "Valentine's Dimitri",
+      "Valentines Dimitri",
+      "Valentine Dimitri",
+      "dimitri7",
+      "Resplendent Quan",
+      "Resp Quan",
+      "R Quan",
+      "Quan (Resplendent)"
     ],
     "heroes": {
       "boey": "<:Green_Tome:1124845959873036289>Boey",
@@ -5020,9 +5203,11 @@
       "dimitri4": "<:Blue_Lance:1124845569496584302>Fallen Dimitri",
       "dimitri5": "<:Green_Axe:1124845885277343754>Summer Dimitri",
       "dimitri6": "<:Green_Axe:1124845885277343754>Winter Dimitri",
+      "dimitri7": "<:Red_Sword:1124846201070698536>Valentines Dimitri",
       "dimitriR": "<:Blue_Lance:1124845569496584302>Dimitri (Resplendent)",
       "quan": "<:Blue_Lance:1124845569496584302>Quan",
-      "quan2": "<:Blue_Bow:1124845525695475845>Dancer Quan"
+      "quan2": "<:Blue_Bow:1124845525695475845>Dancer Quan",
+      "quanR": "<:Blue_Lance:1124845569496584302>Quan (Resplendent)"
     },
     "name": "Chris Hackney"
   },
@@ -5795,7 +5980,16 @@
       "Resplendent Hinoka",
       "Resp Hinoka",
       "R Hinoka",
-      "Hinoka (Resplendent)"
+      "Hinoka (Resplendent)",
+      "Mistress of Fear",
+      "Nuibaba: Mistress of Fear",
+      "Base Nuibaba",
+      "Normal Nuibaba",
+      "Regular Nuibaba",
+      "Rearmed Nuibaba",
+      "Rearm Nuibaba",
+      "Arm Nuibaba",
+      "nuibaba"
     ],
     "HARD_ALT_NAME": [
       "peri",
@@ -5917,7 +6111,16 @@
       "Resplendent Hinoka",
       "Resp Hinoka",
       "R Hinoka",
-      "Hinoka (Resplendent)"
+      "Hinoka (Resplendent)",
+      "Mistress of Fear",
+      "Nuibaba: Mistress of Fear",
+      "Base Nuibaba",
+      "Normal Nuibaba",
+      "Regular Nuibaba",
+      "Rearmed Nuibaba",
+      "Rearm Nuibaba",
+      "Arm Nuibaba",
+      "nuibaba"
     ],
     "heroes": {
       "aversa": "<:Red_Tome:1124846175577710642>Aversa",
@@ -5935,6 +6138,7 @@
       "minerva2": "<:Green_Axe:1124845885277343754>Young Minerva",
       "minerva3": "<:Blue_Lance:1124845569496584302>Spring Minerva",
       "minervaR": "<:Green_Axe:1124845885277343754>Minerva (Resplendent)",
+      "nuibaba": "<:Blue_Tome:1124845593211191297>Rearmed Nuibaba",
       "peri": "<:Blue_Lance:1124845569496584302>Peri"
     },
     "name": "Cindy Robinson"
@@ -6290,7 +6494,13 @@
       "Resplendent Catria",
       "Resp Catria",
       "R Catria",
-      "Catria (Resplendent)"
+      "Catria (Resplendent)",
+      "Willful Blades",
+      "Marisa: Willful Blades",
+      "Desert Marisa",
+      "Harmonic Marisa",
+      "D Marisa",
+      "marisa3"
     ],
     "HARD_ALT_NAME": [
       "catria",
@@ -6467,7 +6677,13 @@
       "Resplendent Catria",
       "Resp Catria",
       "R Catria",
-      "Catria (Resplendent)"
+      "Catria (Resplendent)",
+      "Willful Blades",
+      "Marisa: Willful Blades",
+      "Desert Marisa",
+      "Harmonic Marisa",
+      "D Marisa",
+      "marisa3"
     ],
     "heroes": {
       "catria": "<:Blue_Lance:1124845569496584302>Catria",
@@ -6481,6 +6697,7 @@
       "felicia3": "<:Green_Axe:1124845885277343754>Ice Felicia",
       "marisa": "<:Red_Sword:1124846201070698536>Marisa",
       "marisa2": "<:Blue_Lance:1124845569496584302>Spring Marisa",
+      "marisa3": "<:Green_Axe:1124845885277343754>Desert Marisa",
       "palla3": "<:Blue_Lance:1124845569496584302>Duo Palla",
       "setsuna": "<:Colorless_Bow:1124845636659982457>Setsuna"
     },
@@ -7872,7 +8089,15 @@
       "Summer Female Shez",
       "Summer Shez Female",
       "Summer F Shez",
-      "Summer Shez F"
+      "Summer Shez F",
+      "Snowfield Envoy",
+      "Shez: Snowfield Envoy",
+      "Winter Shez",
+      "Winter Female Shez",
+      "Christmas Shez",
+      "W Shez",
+      "W F Shez",
+      "shez7"
     ],
     "HARD_ALT_NAME": [
       "ullr",
@@ -7961,12 +8186,21 @@
       "Summer Shez",
       "Summer Shez Female",
       "Summer F Shez",
-      "Summer Shez F"
+      "Summer Shez F",
+      "Snowfield Envoy",
+      "Shez: Snowfield Envoy",
+      "Winter Shez",
+      "Winter Female Shez",
+      "Christmas Shez",
+      "W Shez",
+      "W F Shez",
+      "shez7"
     ],
     "heroes": {
       "shez2": "<:Green_Axe:1124845885277343754>Female Shez",
       "shez3": "<:Blue_Dagger:1124845543026335764>Legendary Female Shez",
       "shez4": "<:Red_Sword:1124846201070698536>Summer Female Shez",
+      "shez7": "<:Green_Dagger:1124845796169351320>Winter Female Shez",
       "ullr": "<:Blue_Bow:1124845525695475845>Ullr"
     },
     "name": "Dawn M. Bennett"
@@ -8109,7 +8343,22 @@
       "Earth-Dragon King",
       "Mythic Medeus",
       "Base Medeus",
-      "Normal Medeus"
+      "Normal Medeus",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2"
     ],
     "HARD_ALT_NAME": [
       "medeus",
@@ -8119,10 +8368,26 @@
       "M Medeus",
       "Mythic Medeus",
       "Base Medeus",
-      "Normal Medeus"
+      "Normal Medeus",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2",
+      "Last Earth Dragon",
+      "Medeus: Last Earth Dragon",
+      "Young Medeus",
+      "Y Medeus",
+      "medeus2"
     ],
     "heroes": {
-      "medeus": "<:Colorless_Breath:1124845679076978798>Medeus"
+      "medeus": "<:Colorless_Breath:1124845679076978798>Medeus",
+      "medeus2": "<:Blue_Breath:1124845312637403236>Young Medeus"
     },
     "name": "Dennis Hull"
   },
@@ -8657,7 +8922,13 @@
       "zephia",
       "Zephia1",
       "Zephia: Scheming Dragon",
-      "Scheming Dragon"
+      "Scheming Dragon",
+      "Loving Leader",
+      "Zelestia: Loving Leader",
+      "Base Zelestia",
+      "Normal Zelestia",
+      "Regular Zelestia",
+      "zelestia"
     ],
     "HARD_ALT_NAME": [
       "petrine",
@@ -8669,10 +8940,17 @@
       "Base Petrine",
       "Normal Petrine",
       "Base Prague",
-      "Normal Prague"
+      "Normal Prague",
+      "Loving Leader",
+      "Zelestia: Loving Leader",
+      "Base Zelestia",
+      "Normal Zelestia",
+      "Regular Zelestia",
+      "zelestia"
     ],
     "heroes": {
       "petrine": "<:Blue_Lance:1124845569496584302>Petrine",
+      "zelestia": "<:Green_Tome:1124845959873036289>Zelestia",
       "zephia": "<:Red_Tome:1124846175577710642>Zephia"
     },
     "name": "Elizabeth Maxwell"
@@ -9799,7 +10077,13 @@
       "Base Lonzu",
       "Normal Lonzu",
       "Base Ronkuu",
-      "Normal Ronkuu"
+      "Normal Ronkuu",
+      "Spring Jitters",
+      "Lon'qu: Spring Jitters",
+      "Spring Lon'qu",
+      "Easter Lon'qu",
+      "S Lon'qu",
+      "lonqu2"
     ],
     "HARD_ALT_NAME": [
       "lonquR",
@@ -9816,9 +10100,16 @@
       "Base Lonzu",
       "Normal Lonzu",
       "Base Ronkuu",
-      "Normal Ronkuu"
+      "Normal Ronkuu",
+      "Spring Jitters",
+      "Lon'qu: Spring Jitters",
+      "Spring Lon'qu",
+      "Easter Lon'qu",
+      "S Lon'qu",
+      "lonqu2"
     ],
     "heroes": {
+      "lonqu2": "<:Green_Axe:1124845885277343754>Spring Lon'qu",
       "lonquR": "<:Red_Sword:1124846201070698536>Lon'qu (Resplendent)"
     },
     "name": "Gabe Kunda"
@@ -9967,7 +10258,12 @@
       "Neimi: Tearful Archer",
       "Tearful Archer",
       "Base Neimi",
-      "Normal Neimi"
+      "Normal Neimi",
+      "Blooming Blade",
+      "Malice: Blooming Blade",
+      "Desert Malice",
+      "D Malice",
+      "malice2"
     ],
     "HARD_ALT_NAME": [
       "malice",
@@ -9985,10 +10281,16 @@
       "neimi1",
       "Tearful Archer",
       "Base Neimi",
-      "Normal Neimi"
+      "Normal Neimi",
+      "Blooming Blade",
+      "Malice: Blooming Blade",
+      "Desert Malice",
+      "D Malice",
+      "malice2"
     ],
     "heroes": {
       "malice": "<:Red_Sword:1124846201070698536>Malice",
+      "malice2": "<:Red_Sword:1124846201070698536>Malice",
       "neimi": "<:Red_Bow:1124846280951218289>Neimi"
     },
     "name": "Giselle Fernandez"
@@ -10311,7 +10613,12 @@
       "Base Eph",
       "Picnic Lucas",
       "Legend Eph",
-      "Duo Erica"
+      "Duo Erica",
+      "Desert Mercenary",
+      "Ike: Desert Mercenary",
+      "Desert Ike",
+      "D Ike",
+      "ike8"
     ],
     "HARD_ALT_NAME": [
       "ike1",
@@ -10519,7 +10826,12 @@
       "Picnic Lucas",
       "Ike (Resplendent)",
       "Legend Eph",
-      "Duo Erica"
+      "Duo Erica",
+      "Desert Mercenary",
+      "Ike: Desert Mercenary",
+      "Desert Ike",
+      "D Ike",
+      "ike8"
     ],
     "heroes": {
       "eirika5": "<:Red_Sword:1124846201070698536>Duo Eirika",
@@ -10543,6 +10855,7 @@
       "ike5": "<:Red_Sword:1124846201070698536>Fallen Ike",
       "ike6": "<:Red_Sword:1124846201070698536>Duo Ike",
       "ike7": "<:Red_Sword:1124846201070698536>Emblem Ike",
+      "ike8": "<:Blue_Lance:1124845569496584302>Ike",
       "ikeR": "<:Red_Sword:1124846201070698536>Ike (Resplendent)",
       "lukas": "<:Blue_Lance:1124845569496584302>Lukas",
       "lukas2": "<:Blue_Lance:1124845569496584302>Picnic Lukas",
@@ -11469,7 +11782,13 @@
       "Bridal Pant",
       "Groom Pant",
       "Bride Pant",
-      "Wedding Pant"
+      "Wedding Pant",
+      "Indulging Pain",
+      "Griss: Indulging Pain",
+      "Base Griss",
+      "Normal Griss",
+      "Regular Griss",
+      "griss"
     ],
     "HARD_ALT_NAME": [
       "astram",
@@ -11505,10 +11824,17 @@
       "Bridal Pant",
       "Groom Pant",
       "Bride Pant",
-      "Wedding Pant"
+      "Wedding Pant",
+      "Indulging Pain",
+      "Griss: Indulging Pain",
+      "Base Griss",
+      "Normal Griss",
+      "Regular Griss",
+      "griss"
     ],
     "heroes": {
       "astram": "<:Red_Sword:1124846201070698536>Astram",
+      "griss": "<:Green_Tome:1124845959873036289>Griss",
       "pent": "<:Green_Tome:1124845959873036289>Pent",
       "pent2": "<:Blue_Tome:1124845593211191297>Bridal Pent"
     },
@@ -11930,7 +12256,17 @@
       "Brave Beleth Female",
       "Leg Beleth",
       "Legend Byleth Female",
-      "Normal F Byleth"
+      "Normal F Byleth",
+      "Willful Blades",
+      "Marisa: Willful Blades",
+      "Desert Marisa",
+      "Harmonic Marisa",
+      "D Marisa",
+      "marisa3",
+      "Resplendent Byleth",
+      "Resp Byleth",
+      "R Byleth",
+      "Byleth (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "Harmonized Beleth",
@@ -12127,14 +12463,26 @@
       "Brave Beleth Female",
       "Leg Beleth Female",
       "Legend Byleth Female",
-      "Normal F Byleth"
+      "Normal F Byleth",
+      "Willful Blades",
+      "Marisa: Willful Blades",
+      "Desert Marisa",
+      "Harmonic Marisa",
+      "D Marisa",
+      "marisa3",
+      "Resplendent Byleth",
+      "Resp Byleth",
+      "R Byleth",
+      "Byleth (Resplendent)"
     ],
     "heroes": {
       "byleth": "<:Red_Sword:1124846201070698536>Female Byleth",
       "byleth3": "<:Red_Tome:1124846175577710642>Duo Byleth",
       "byleth5": "<:Blue_Tome:1124845593211191297>Legendary Female Byleth",
       "byleth6": "<:Colorless_Tome:1124845725960904734>Brave Byleth",
-      "byleth9": "<:Red_Sword:1124846201070698536>Winter Byleth"
+      "byleth9": "<:Red_Sword:1124846201070698536>Winter Byleth",
+      "bylethR": "<:Red_Sword:1124846201070698536>Female Byleth (Resplendent)",
+      "marisa3": "<:Green_Axe:1124845885277343754>Desert Marisa"
     },
     "name": "Jeannie Tirado"
   },
@@ -12163,7 +12511,12 @@
       "Tethys: Beloved Dancer",
       "Beloved Dancer",
       "Base Tethys",
-      "Normal Tethys"
+      "Normal Tethys",
+      "Dancing Sands",
+      "Tethys: Dancing Sands",
+      "Desert Tethys",
+      "D Tethys",
+      "tethys2"
     ],
     "HARD_ALT_NAME": [
       "tethys",
@@ -12171,10 +12524,16 @@
       "tethys1",
       "Beloved Dancer",
       "Base Tethys",
-      "Normal Tethys"
+      "Normal Tethys",
+      "Dancing Sands",
+      "Tethys: Dancing Sands",
+      "Desert Tethys",
+      "D Tethys",
+      "tethys2"
     ],
     "heroes": {
-      "tethys": "<:Colorless_Dagger:1124845658617155734>Tethys"
+      "tethys": "<:Colorless_Dagger:1124845658617155734>Tethys",
+      "tethys2": "<:Colorless_Dagger:1124845658617155734>Tethys"
     },
     "name": "Jennifer Losi"
   },
@@ -12597,7 +12956,17 @@
       "W Claude",
       "Brave Claude",
       "Claude: Yuletide Schemer",
-      "Base Jamke"
+      "Base Jamke",
+      "Resplendent Claude",
+      "Resp Claude",
+      "R Claude",
+      "Claude (Resplendent)",
+      "Distant Deer",
+      "Claude: Distant Deer",
+      "Valentine's Claude",
+      "Valentines Claude",
+      "Valentine Claude",
+      "claude7"
     ],
     "HARD_ALT_NAME": [
       "L Claude",
@@ -12651,7 +13020,17 @@
       "Claude: Yuletide Schemer",
       "B Claude",
       "Base Jamke",
-      "Canas"
+      "Canas",
+      "Resplendent Claude",
+      "Resp Claude",
+      "R Claude",
+      "Claude (Resplendent)",
+      "Distant Deer",
+      "Claude: Distant Deer",
+      "Valentine's Claude",
+      "Valentines Claude",
+      "Valentine Claude",
+      "claude7"
     ],
     "heroes": {
       "canas": "<:Red_Tome:1124846175577710642>Canas",
@@ -12661,6 +13040,8 @@
       "claude4": "<:Blue_Dagger:1124845543026335764>Summer Claude",
       "claude5": "<:Green_Dagger:1124845796169351320>Wind Claude",
       "claude6": "<:Colorless_Bow:1124845636659982457>Winter Claude",
+      "claude7": "<:Blue_Bow:1124845525695475845>Valentines Claude",
+      "claudeR": "<:Colorless_Bow:1124845636659982457>Claude (Resplendent)",
       "jamke": "<:Colorless_Bow:1124845636659982457>Jamke"
     },
     "name": "Joe Zieja"
@@ -13414,6 +13795,8 @@
       "Harmonic Lin",
       "Harmonized Lin",
       "Ninja Lin",
+      "Florilyn",
+      "Florlyn",
       "Lilina: Firelight Leader",
       "Firelight Leader",
       "Legendary Lilina",
@@ -13864,7 +14247,20 @@
       "Summer Olivia",
       "S Olivia",
       "Beach Olivia",
-      "olivia4"
+      "olivia4",
+      "Spring Dance",
+      "Plumeria: Spring Dance",
+      "Spring Plumeria",
+      "Easter Plumeria",
+      "S Plumeria",
+      "Harmonic Spring Plumeria",
+      "Harmonized Spring Plumeria",
+      "Harmonic Plumeria",
+      "Harmonized Spring Plumeria",
+      "Duo Spring Plumeria",
+      "Duo Plumeria",
+      "D Plumeria",
+      "plumeria4"
     ],
     "HARD_ALT_NAME": [
       "anna",
@@ -13956,7 +14352,20 @@
       "Summer Olivia",
       "S Olivia",
       "Beach Olivia",
-      "olivia4"
+      "olivia4",
+      "Spring Dance",
+      "Plumeria: Spring Dance",
+      "Spring Plumeria",
+      "Easter Plumeria",
+      "S Plumeria",
+      "Harmonic Spring Plumeria",
+      "Harmonized Spring Plumeria",
+      "Harmonic Plumeria",
+      "Harmonized Spring Plumeria",
+      "Duo Spring Plumeria",
+      "Duo Plumeria",
+      "D Plumeria",
+      "plumeria4"
     ],
     "heroes": {
       "anna": "<:Green_Axe:1124845885277343754>Anna",
@@ -13971,7 +14380,8 @@
       "olivia": "<:Red_Sword:1124846201070698536>Olivia",
       "olivia2": "<:Colorless_Dagger:1124845658617155734>Dancer Olivia",
       "olivia3": "<:Red_Sword:1124846201070698536>Pegasus Olivia",
-      "olivia4": "<:Colorless_Tome:1124845725960904734>Summer Olivia"
+      "olivia4": "<:Colorless_Tome:1124845725960904734>Summer Olivia",
+      "plumeria4": "<:Blue_Lance:1124845569496584302>Harmonic Spring Plumeria"
     },
     "name": "Karen Strassman"
   },
@@ -14290,7 +14700,12 @@
       "Base Savr",
       "Normal Savr",
       "Base Sabre",
-      "Normal Sabre"
+      "Normal Sabre",
+      "Dune Walker",
+      "Saber: Dune Walker",
+      "Desert Saber",
+      "D Saber",
+      "saber2"
     ],
     "HARD_ALT_NAME": [
       "saber",
@@ -14312,10 +14727,16 @@
       "Base Sabre",
       "Normal Sabre",
       "saberR",
-      "Saber (Resplendent)"
+      "Saber (Resplendent)",
+      "Dune Walker",
+      "Saber: Dune Walker",
+      "Desert Saber",
+      "D Saber",
+      "saber2"
     ],
     "heroes": {
       "saber": "<:Red_Sword:1124846201070698536>Saber",
+      "saber2": "<:Blue_Lance:1124845569496584302>Saber",
       "saberR": "<:Red_Sword:1124846201070698536>Saber (Resplendent)"
     },
     "name": "Keith Silverstein"
@@ -14624,7 +15045,13 @@
       "Eirika: Resolute Princess",
       "A Eirika",
       "Attuned Eirika",
-      "eirika8"
+      "eirika8",
+      "Of the Sacred",
+      "Eirika: Of the Sacred",
+      "Emblem Eirika",
+      "Engage Eirika",
+      "E Eirika",
+      "eirika9"
     ],
     "HARD_ALT_NAME": [
       "eirika",
@@ -14775,7 +15202,13 @@
       "Eirika: Resolute Princess",
       "A Eirika",
       "Attuned Eirika",
-      "eirika8"
+      "eirika8",
+      "Of the Sacred",
+      "Eirika: Of the Sacred",
+      "Emblem Eirika",
+      "Engage Eirika",
+      "E Eirika",
+      "eirika9"
     ],
     "heroes": {
       "eirika": "<:Red_Sword:1124846201070698536>Eirika",
@@ -14786,6 +15219,7 @@
       "eirika6": "<:Blue_Lance:1124845569496584302>Brave Eirika",
       "eirika7": "<:Green_Tome:1124845959873036289>Summer Eirika",
       "eirika8": "<:Green_Axe:1124845885277343754>Attuned Eirika",
+      "eirika9": "<:Red_Sword:1124846201070698536>Emblem Eirika",
       "eirikaR": "<:Red_Sword:1124846201070698536>Eirika (Resplendent)",
       "katarina": "<:Red_Tome:1124846175577710642>Katarina",
       "katarina2": "<:Blue_Tome:1124845593211191297>Plegian Katarina"
@@ -14805,7 +15239,13 @@
       "Dorcas: Pumpkin Smasher",
       "Pumpkin Smasher",
       "Halloween Dorcas",
-      "Harvest Dorcas"
+      "Harvest Dorcas",
+      "Priest of Mila",
+      "Nomah: Priest of Mila",
+      "Base Nomah",
+      "Normal Nomah",
+      "Regular Nomah",
+      "nomah"
     ],
     "HARD_ALT_NAME": [
       "surtrR",
@@ -14826,10 +15266,17 @@
       "Pumpkin Smasher",
       "H Dorcas",
       "Horcas",
-      "Harvest Dorcas"
+      "Harvest Dorcas",
+      "Priest of Mila",
+      "Nomah: Priest of Mila",
+      "Base Nomah",
+      "Normal Nomah",
+      "Regular Nomah",
+      "nomah"
     ],
     "heroes": {
       "dorcas2": "<:Green_Axe:1124845885277343754>Halloween Dorcas",
+      "nomah": "<:Green_Tome:1124845959873036289>Nomah",
       "surtrR": "<:Green_Axe:1124845885277343754>Surtr (Resplendent)",
       "yenfay": "<:Red_Sword:1124846201070698536>Yen'fay"
     },
@@ -15277,7 +15724,11 @@
       "Legendary Arum",
       "Alm: Lovebird Duo",
       "CYL Soren",
-      "Wind of Tradition"
+      "Wind of Tradition",
+      "Resplendent Brave Alm",
+      "Resp Brave Alm",
+      "R Brave Alm",
+      "Brave Alm (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "Child Senerio",
@@ -15388,12 +15839,17 @@
       "soren1",
       "K Senerio",
       "Young Senerio",
-      "gk1"
+      "gk1",
+      "Resplendent Brave Alm",
+      "Resp Brave Alm",
+      "R Brave Alm",
+      "Brave Alm (Resplendent)"
     ],
     "heroes": {
       "alm": "<:Red_Sword:1124846201070698536>Alm",
       "alm2": "<:Colorless_Bow:1124845636659982457>Legendary Alm",
       "alm3": "<:Red_Sword:1124846201070698536>Brave Alm",
+      "alm3R": "<:Red_Sword:1124846201070698536>Brave Alm (Resplendent)",
       "alm4": "<:Green_Axe:1124845885277343754>Duo Alm",
       "almR": "<:Red_Sword:1124846201070698536>Alm (Resplendent)",
       "gatekeeper": "<:Green_Tome:1124845959873036289>Brave Gatekeeper",
@@ -15503,7 +15959,13 @@
       "Elm: Resolute Grouch",
       "Resolute Grouch",
       "New Year Elm",
-      "New years Elm"
+      "New years Elm",
+      "Retainer to Embla",
+      "Elm: Retainer to Embla",
+      "Base Elm",
+      "Normal Elm",
+      "Regular Elm",
+      "elm"
     ],
     "HARD_ALT_NAME": [
       "rennac",
@@ -15530,16 +15992,21 @@
       "New years Kysha",
       "New Year Kisa",
       "New years Kisa",
-      "elm",
       "New Year Elm",
-      "elm1",
       "Resolute Grouch",
-      "Elm",
+      "Elm2",
       "NY Elm",
-      "New years Elm"
+      "New years Elm",
+      "Retainer to Embla",
+      "Elm: Retainer to Embla",
+      "Base Elm",
+      "Normal Elm",
+      "Regular Elm",
+      "elm"
     ],
     "heroes": {
-      "elm": "<:Green_Beast:1124845912385138738>New Year Elm",
+      "elm2": "<:Green_Beast:1124845912385138738>New Year Elm",
+      "elm": "<:Red_Beast:1124846309208248381> Elm",
       "kyza": "<:Red_Beast:1124846309208248381>New Year Kyza",
       "rennac": "<:Green_Dagger:1124845796169351320>Rennac"
     },
@@ -15618,7 +16085,7 @@
     "ALT_NAME": [
       "Harmonic Shamir",
       "Christmas Yunaka",
-      "yunaka",
+      "yunaka2",
       "Base Catherine",
       "Spirited Envoy",
       "Catherine: Thunder Knight",
@@ -15636,14 +16103,23 @@
       "Base Sylvia",
       "Traveling Dancer",
       "Normal Sylvia",
-      "Yunaka: Spirited Envoy"
+      "Yunaka: Spirited Envoy",
+      "Hidden Mask",
+      "Yunaka: Hidden Mask",
+      "Base Yunaka",
+      "Normal Yunaka",
+      "Regular Yunaka",
+      "Aided Yunaka",
+      "Aid Yunaka",
+      "Yunaka",
+      "yunaka1"
     ],
     "HARD_ALT_NAME": [
       "Harmonic Shamir",
       "Sylvia",
       "Christmas Yunaka",
       "Dhamir",
-      "yunaka",
+      "yunaka2",
       "Base Catherine",
       "Silvia",
       "catherine",
@@ -15667,13 +16143,23 @@
       "Normal Sylvia",
       "shamir3",
       "Yunaka: Spirited Envoy",
-      "silvia"
+      "silvia",
+      "Hidden Mask",
+      "Yunaka: Hidden Mask",
+      "Base Yunaka",
+      "Normal Yunaka",
+      "Regular Yunaka",
+      "Aided Yunaka",
+      "Aid Yunaka",
+      "Yunaka",
+      "yunaka1"
     ],
     "heroes": {
       "catherine": "<:Red_Sword:1124846201070698536>Catherine",
       "shamir3": "<:Blue_Bow:1124845525695475845>Duo Shamir",
       "silvia": "<:Red_Sword:1124846201070698536>Silvia",
-      "yunaka": "<:Colorless_Dagger:1124845658617155734>Winter Yunaka"
+      "yunaka": "<:Colorless_Dagger:1124845658617155734>Aided Yunaka",
+      "yunaka2": "<:Colorless_Dagger:1124845658617155734>Winter Yunaka"
     },
     "name": "Laura Post"
   },
@@ -17125,7 +17611,14 @@
       "Ascended Amelia",
       "Ascendant Amelia",
       "Ascendent Amelia",
-      "amelia2"
+      "amelia2",
+      "Sparkling Smile",
+      "Elise: Sparkling Smile",
+      "Young Elise",
+      "Baby Elise",
+      "Child Elise",
+      "Y Elise",
+      "elise5"
     ],
     "HARD_ALT_NAME": [
       "fir",
@@ -17316,7 +17809,14 @@
       "Ascended Amelia",
       "Ascendant Amelia",
       "Ascendent Amelia",
-      "amelia2"
+      "amelia2",
+      "Sparkling Smile",
+      "Elise: Sparkling Smile",
+      "Young Elise",
+      "Baby Elise",
+      "Child Elise",
+      "Y Elise",
+      "elise5"
     ],
     "heroes": {
       "amelia": "<:Green_Axe:1124845885277343754>Amelia",
@@ -17327,6 +17827,7 @@
       "elise2": "<:Green_Tome:1124845959873036289>Summer Elise",
       "elise3": "<:Red_Dagger:1124846223518605324>Bath Elise",
       "elise4": "<:Colorless_Staff:1124845704444137592>Duo Elise",
+      "elise5": "<:Colorless_Staff:1124845704444137592>Young Elise",
       "eliseR": "<:Colorless_Staff:1124845704444137592>Elise (Resplendent)",
       "fir": "<:Red_Sword:1124846201070698536>Fir",
       "fir2": "<:Green_Axe:1124845885277343754>Spring Fir",
@@ -17360,7 +17861,17 @@
       "W Nel",
       "Bride Nel",
       "Bridal Nel",
-      "nel"
+      "nel2",
+      "Stoic Dragon",
+      "Nel: Stoic Dragon",
+      "Base Nel",
+      "Normal Nel",
+      "Regular Nel",
+      "Rearmed Nel",
+      "Rearm Nel",
+      "Arm Nel",
+      "Nel",
+      "nel1"
     ],
     "HARD_ALT_NAME": [
       "hilda4",
@@ -17392,11 +17903,22 @@
       "W Nel",
       "Bride Nel",
       "Bridal Nel",
-      "nel"
+      "nel2",
+      "Stoic Dragon",
+      "Nel: Stoic Dragon",
+      "Base Nel",
+      "Normal Nel",
+      "Regular Nel",
+      "Rearmed Nel",
+      "Rearm Nel",
+      "Arm Nel",
+      "Nel",
+      "nel1"
     ],
     "heroes": {
       "hilda4": "<:Red_Tome:1124846175577710642>Jugdral Hilda",
-      "nel": "<:Green_Breath:1124845770978361425>Bride Nel"
+      "nel": "<:Blue_Breath:1124845312637403236>Rearmed Nel",
+      "nel2": "<:Green_Breath:1124845770978361425>Bride Nel"
     },
     "name": "Liz Morey"
   },
@@ -17668,7 +18190,17 @@
       "Mending Hand",
       "Ratatoskr: Mending Hand",
       "Regular Ratatoskr",
-      "Normal Lara"
+      "Normal Lara",
+      "Sisters of Healing",
+      "Hei\u00f0r\u00fan: Sisters of Healing",
+      "New Year Hei\u00f0r\u00fan",
+      "New Years Hei\u00f0r\u00fan",
+      "NY Hei\u00f0r\u00fan",
+      "New Year Heidrun",
+      "New Years Heidrun",
+      "NY Heidrun",
+      "hei\u00f0r\u00fan2",
+      "heidrun2"
     ],
     "HARD_ALT_NAME": [
       "ratatouille",
@@ -17686,9 +18218,20 @@
       "Mending Hand",
       "Ratatoskr: Mending Hand",
       "Regular Ratatoskr",
-      "Normal Lara"
+      "Normal Lara",
+      "Sisters of Healing",
+      "Hei\u00f0r\u00fan: Sisters of Healing",
+      "New Year Hei\u00f0r\u00fan",
+      "New Years Hei\u00f0r\u00fan",
+      "NY Hei\u00f0r\u00fan",
+      "New Year Heidrun",
+      "New Years Heidrun",
+      "NY Heidrun",
+      "hei\u00f0r\u00fan2",
+      "heidrun2"
     ],
     "heroes": {
+      "heidrun2": "<:Colorless_Tome:1124845725960904734>New Year Hei\u00f0r\u00fan",
       "lara": "<:Red_Dagger:1124846223518605324>Lara",
       "ratatoskr": "<:Blue_Beast:1124845338688233575>Ratatoskr"
     },
@@ -17898,7 +18441,14 @@
       "Silent Bloodline",
       "Corrin: Silent Bloodline",
       "Brave Corrin",
-      "CYL Corrin"
+      "CYL Corrin",
+      "Young Kinship",
+      "Corrin: Young Kinship",
+      "Young Corrin",
+      "Baby Corrin",
+      "Child Corrin",
+      "Y Corrin",
+      "corrin16"
     ],
     "HARD_ALT_NAME": [
       "corrin2",
@@ -18212,12 +18762,20 @@
       "Corrin: Silent Bloodline",
       "Brave Corrin",
       "CYL Corrin",
-      "corrin14"
+      "corrin14",
+      "Young Kinship",
+      "Corrin: Young Kinship",
+      "Young Corrin",
+      "Baby Corrin",
+      "Child Corrin",
+      "Y Corrin",
+      "corrin16"
     ],
     "heroes": {
       "corrin10": "<:Green_Tome:1124845959873036289>Duo Corrin",
       "corrin12": "<:Blue_Breath:1124845312637403236>Halloween Female Corrin",
       "corrin14": "<:Colorless_Breath:1124845679076978798>Brave Corrin",
+      "corrin16": "<:Blue_Breath:1124845312637403236>Young Corrin",
       "corrin2": "<:Blue_Breath:1124845312637403236>Female Corrin",
       "corrin2R": "<:Blue_Breath:1124845312637403236>Female Corrin (Resplendent)",
       "corrin3": "<:Blue_Tome:1124845593211191297>Summer Corrin",
@@ -18491,7 +19049,11 @@
       "Summer Hrid",
       "S Hrid",
       "Beach Hrid",
-      "hrid3"
+      "hrid3",
+      "Resplendent Lyon",
+      "Resp Lyon",
+      "R Lyon",
+      "Lyon (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "Demon King",
@@ -18609,7 +19171,11 @@
       "Summer Hrid",
       "S Hrid",
       "Beach Hrid",
-      "hrid3"
+      "hrid3",
+      "Resplendent Lyon",
+      "Resp Lyon",
+      "R Lyon",
+      "Lyon (Resplendent)"
     ],
     "heroes": {
       "ephraim5": "<:Blue_Lance:1124845569496584302>Duo Ephraim",
@@ -18622,6 +19188,7 @@
       "lyon3": "<:Blue_Tome:1124845593211191297>Young Lyon",
       "lyon4": "<:Red_Sword:1124846201070698536>Summer Lyon",
       "lyon5": "<:Green_Tome:1124845959873036289>Valentines Lyon",
+      "lyonR": "<:Red_Tome:1124846175577710642>Lyon (Resplendent)",
       "seteth": "<:Blue_Lance:1124845569496584302>Seteth"
     },
     "name": "Mark P. Whitten"
@@ -19611,7 +20178,13 @@
       "Fallen Veyle",
       "F Veyle",
       "Corrupted Veyle",
-      "veyle2"
+      "veyle2",
+      "Spring Tranquility",
+      "Veyle: Spring Tranquility",
+      "Spring Veyle",
+      "Easter Veyle",
+      "S Veyle",
+      "veyle3"
     ],
     "HARD_ALT_NAME": [
       "Gentle Dragon",
@@ -19629,11 +20202,18 @@
       "Fallen Veyle",
       "F Veyle",
       "Corrupted Veyle",
-      "veyle2"
+      "veyle2",
+      "Spring Tranquility",
+      "Veyle: Spring Tranquility",
+      "Spring Veyle",
+      "Easter Veyle",
+      "S Veyle",
+      "veyle3"
     ],
     "heroes": {
       "veyle": "<:Blue_Tome:1124845593211191297>Veyle",
-      "veyle2": "<:Colorless_Tome:1124845725960904734>Fallen Veyle"
+      "veyle2": "<:Colorless_Tome:1124845725960904734>Fallen Veyle",
+      "veyle3": "<:Red_Tome:1124846175577710642>Spring Veyle"
     },
     "name": "Megan Taylor Harvey"
   },
@@ -19770,7 +20350,29 @@
       "Resplendent Tiki",
       "Resp Tiki",
       "R Tiki",
-      "Tiki (Resplendent)"
+      "Tiki (Resplendent)",
+      "Ruler of Dragons",
+      "Naga: Ruler of Dragons",
+      "Young Naga",
+      "Y Naga",
+      "naga3",
+      "Dragon's Progeny",
+      "Tiki: Dragon's Progeny",
+      "Young Tiki",
+      "Y Tiki",
+      "Attuned Tiki",
+      "tiki11",
+      "Ruler of Dragons",
+      "Naga: Ruler of Dragons",
+      "Young Naga",
+      "Y Naga",
+      "naga3",
+      "Dragon's Progeny",
+      "Tiki: Dragon's Progeny",
+      "Young Tiki",
+      "Y Tiki",
+      "Attuned Tiki",
+      "tiki11"
     ],
     "HARD_ALT_NAME": [
       "tiki",
@@ -19998,13 +20600,37 @@
       "Resp Tiki",
       "R Tiki",
       "Tiki (Resplendent)",
-      "tiki2R"
+      "tiki2R",
+      "Ruler of Dragons",
+      "Naga: Ruler of Dragons",
+      "Young Naga",
+      "Y Naga",
+      "naga3",
+      "Dragon's Progeny",
+      "Tiki: Dragon's Progeny",
+      "Young Tiki",
+      "Y Tiki",
+      "Attuned Tiki",
+      "tiki11",
+      "Ruler of Dragons",
+      "Naga: Ruler of Dragons",
+      "Young Naga",
+      "Y Naga",
+      "naga3",
+      "Dragon's Progeny",
+      "Tiki: Dragon's Progeny",
+      "Young Tiki",
+      "Y Tiki",
+      "Attuned Tiki",
+      "tiki11"
     ],
     "heroes": {
       "naga": "<:Blue_Breath:1124845312637403236>Naga",
       "naga2": "<:Colorless_Breath:1124845679076978798>Halloween Naga",
+      "naga3": "<:Colorless_Breath:1124845679076978798>Young Naga",
       "tiki": "<:Red_Breath:1124846247673610240>Young Tiki",
       "tiki10": "<:Colorless_Breath:1124845679076978798>Harmonic Adult Tiki",
+      "tiki11": "<:Green_Breath:1124845770978361425>Attuned Young Tiki",
       "tiki2": "<:Red_Breath:1124846247673610240>Adult Tiki",
       "tiki2R": "<:Red_Breath:1124846247673610240>Adult Tiki (Resplendent)",
       "tiki3": "<:Green_Axe:1124845885277343754>Summer Adult Tiki",
@@ -20081,7 +20707,13 @@
       "Arm Dana",
       "Rearmed Turner",
       "Rearm Turner",
-      "Arm Turner"
+      "Arm Turner",
+      "Soaring New Year",
+      "Tana: Soaring New Year",
+      "New Year Tana",
+      "New Years Tana",
+      "NY Tana",
+      "tana6"
     ],
     "HARD_ALT_NAME": [
       "tana",
@@ -20181,7 +20813,13 @@
       "Arm Dana",
       "Rearmed Turner",
       "Rearm Turner",
-      "Arm Turner"
+      "Arm Turner",
+      "Soaring New Year",
+      "Tana: Soaring New Year",
+      "New Year Tana",
+      "New Years Tana",
+      "NY Tana",
+      "tana6"
     ],
     "heroes": {
       "maribelle": "<:Colorless_Staff:1124845704444137592>Maribelle",
@@ -20189,6 +20827,7 @@
       "tana3": "<:Blue_Lance:1124845569496584302>Young Tana",
       "tana4": "<:Green_Dagger:1124845796169351320>Harmonic Tana",
       "tana5": "<:Colorless_Bow:1124845636659982457>Rearmed Tana",
+      "tana6": "<:Red_Sword:1124846201070698536>New Year Tana",
       "tanaR": "<:Blue_Lance:1124845569496584302>Tana (Resplendent)"
     },
     "name": "Melissa Fahn"
@@ -20679,7 +21318,13 @@
       "Base Laslow",
       "Bunny Inigo",
       "inigo",
-      "Regular Inigo"
+      "Regular Inigo",
+      "Blithe Mercenary",
+      "Jesse: Blithe Mercenary",
+      "Base Jesse",
+      "Normal Jesse",
+      "Regular Jesse",
+      "jesse"
     ],
     "HARD_ALT_NAME": [
       "abel",
@@ -20743,7 +21388,13 @@
       "inigo",
       "Regular Inigo",
       "Laslow",
-      "abel1"
+      "abel1",
+      "Blithe Mercenary",
+      "Jesse: Blithe Mercenary",
+      "Base Jesse",
+      "Normal Jesse",
+      "Regular Jesse",
+      "jesse"
     ],
     "heroes": {
       "abel": "<:Blue_Lance:1124845569496584302>Abel",
@@ -20753,6 +21404,7 @@
       "inigo3": "<:Green_Bow:1124845936426897428>Spring Inigo",
       "jeorge": "<:Colorless_Bow:1124845636659982457>Jeorge",
       "jeorgeR": "<:Colorless_Bow:1124845636659982457>Jeorge (Resplendent)",
+      "jesse": "<:Red_Sword:1124846201070698536>Jesse",
       "laslow": "<:Red_Sword:1124846201070698536>Laslow"
     },
     "name": "Mick Wingert"
@@ -20953,10 +21605,21 @@
       "F Ursula",
       "Corrupted Ursula",
       "ursula4",
+      "Resplendent Brave Camilla",
+      "Resp Brave Camilla",
+      "R Brave Camilla",
+      "Brave Camilla (Resplendent)",
       "Resplendent Camilla",
       "Resp Camilla",
       "R Camilla",
-      "Camilla (Resplendent)"
+      "Camilla (Resplendent)",
+      "Young Beauty",
+      "Camilla: Young Beauty",
+      "Young Camilla",
+      "Baby Camilla",
+      "Child Camilla",
+      "Y Camilla",
+      "camilla10"
     ],
     "HARD_ALT_NAME": [
       "Adrift Camilla",
@@ -21059,19 +21722,32 @@
       "F Ursula",
       "Corrupted Ursula",
       "ursula4",
+      "Resplendent Brave Camilla",
+      "Resp Brave Camilla",
+      "R Brave Camilla",
+      "Brave Camilla (Resplendent)",
       "Resplendent Camilla",
       "Resp Camilla",
       "R Camilla",
-      "Camilla (Resplendent)"
+      "Camilla (Resplendent)",
+      "Young Beauty",
+      "Camilla: Young Beauty",
+      "Young Camilla",
+      "Baby Camilla",
+      "Child Camilla",
+      "Y Camilla",
+      "camilla10"
     ],
     "heroes": {
       "camilla": "<:Green_Axe:1124845885277343754>Camilla",
+      "camilla10": "<:Green_Axe:1124845885277343754>Young Camilla",
       "camilla2": "<:Green_Tome:1124845959873036289>Spring Camilla",
       "camilla3": "<:Red_Sword:1124846201070698536>New Year Camilla",
       "camilla4": "<:Blue_Tome:1124845593211191297>Summer Camilla",
       "camilla5": "<:Red_Tome:1124846175577710642>Adrift Camilla",
       "camilla6": "<:Colorless_Dagger:1124845658617155734>Bath Camilla",
       "camilla7": "<:Colorless_Staff:1124845704444137592>Brave Camilla",
+      "camilla7R": "<:Colorless_Staff:1124845704444137592>Brave Camilla (Resplendent)",
       "camilla8": "<:Red_Tome:1124846175577710642>Ninja Camilla",
       "camilla9": "<:Green_Tome:1124845959873036289>Legendary Camilla",
       "camillaR": "<:Green_Axe:1124845885277343754>Camilla (Resplendent)",
@@ -21585,7 +22261,12 @@
       "Fallen Female Marc",
       "Fallen Marc Female",
       "Fallen F Marc",
-      "Fallen Marc F"
+      "Fallen Marc F",
+      "Resplendent F Morgan",
+      "Resplendent Female Morgan",
+      "Resp F Morgan",
+      "R F Morgan",
+      "Female Morgan (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "morgan2",
@@ -21685,10 +22366,16 @@
       "Fallen Female Marc",
       "Fallen Marc Female",
       "Fallen F Marc",
-      "Fallen Marc F"
+      "Fallen Marc F",
+      "Resplendent F Morgan",
+      "Resplendent Female Morgan",
+      "Resp F Morgan",
+      "R F Morgan",
+      "Female Morgan (Resplendent)"
     ],
     "heroes": {
       "morgan2": "<:Blue_Tome:1124845593211191297>Female Morgan",
+      "morgan2R": "<:Blue_Tome:1124845593211191297>Female Morgan (Resplendent)",
       "morgan4": "<:Green_Axe:1124845885277343754>Fallen Female Morgan",
       "phila": "<:Blue_Lance:1124845569496584302>Phila"
     },
@@ -21723,7 +22410,20 @@
       "Rearmed Plumeria",
       "Rearm Plumeria",
       "Arm Plumeria",
-      "plumeria3"
+      "plumeria3",
+      "Spring Dance",
+      "Plumeria: Spring Dance",
+      "Spring Plumeria",
+      "Easter Plumeria",
+      "S Plumeria",
+      "Harmonic Spring Plumeria",
+      "Harmonized Spring Plumeria",
+      "Harmonic Plumeria",
+      "Harmonized Spring Plumeria",
+      "Duo Spring Plumeria",
+      "Duo Plumeria",
+      "D Plumeria",
+      "plumeria4"
     ],
     "HARD_ALT_NAME": [
       "plumeria",
@@ -21772,13 +22472,27 @@
       "Rearm Plumeria",
       "Arm Plumeria",
       "plumeria3",
-      "plumeria3"
+      "plumeria3",
+      "Spring Dance",
+      "Plumeria: Spring Dance",
+      "Spring Plumeria",
+      "Easter Plumeria",
+      "S Plumeria",
+      "Harmonic Spring Plumeria",
+      "Harmonized Spring Plumeria",
+      "Harmonic Plumeria",
+      "Harmonized Spring Plumeria",
+      "Duo Spring Plumeria",
+      "Duo Plumeria",
+      "D Plumeria",
+      "plumeria4"
     ],
     "heroes": {
       "caeda4": "<:Green_Axe:1124845885277343754>Harmonic Caeda",
       "plumeria": "<:Red_Tome:1124846175577710642>Plumeria",
       "plumeria2": "<:Colorless_Bow:1124845636659982457>New Year Plumeria",
-      "plumeria3": "<:Blue_Tome:1124845593211191297>Rearmed Plumeria"
+      "plumeria3": "<:Blue_Tome:1124845593211191297>Rearmed Plumeria",
+      "plumeria4": "<:Blue_Lance:1124845569496584302>Harmonic Spring Plumeria"
     },
     "name": "Nicole Gose"
   },
@@ -21907,7 +22621,12 @@
       "Normal Doga",
       "Normal Mamori",
       "Mamori: Microwavin' Idol",
-      "Normal Bramimmond"
+      "Normal Bramimmond",
+      "Steel Warrior",
+      "Hector: Steel Warrior",
+      "Sword Hector",
+      "Attuned Hector",
+      "hector7"
     ],
     "HARD_ALT_NAME": [
       "Mysterious Knight",
@@ -22059,7 +22778,12 @@
       "Sirius",
       "Normal Bramimmond",
       "edrag1",
-      "M Brammimmond"
+      "M Brammimmond",
+      "Steel Warrior",
+      "Hector: Steel Warrior",
+      "Sword Hector",
+      "Attuned Hector",
+      "hector7"
     ],
     "heroes": {
       "basilio": "<:Green_Axe:1124845885277343754>Basilio",
@@ -22074,6 +22798,7 @@
       "hector4R": "<:Blue_Lance:1124845569496584302>Brave Hector (Resplendent)",
       "hector5": "<:Red_Sword:1124846201070698536>Duo Hector",
       "hector6": "<:Green_Axe:1124845885277343754>Young Hector",
+      "hector7": "<:Red_Sword:1124846201070698536>Attuned Hector",
       "hectorR": "<:Green_Axe:1124845885277343754>Hector (Resplendent)",
       "mamori": "<:Green_Axe:1124845885277343754>Mamori",
       "sirius": "<:Blue_Lance:1124845569496584302>Sirius",
@@ -23229,7 +23954,13 @@
       "Hardin: Dark Emperor",
       "Dark Emperor",
       "Fallen Hardin",
-      "Fallen Coyote"
+      "Fallen Coyote",
+      "Priest of Duma",
+      "Jedah: Priest of Duma",
+      "Base Jedah",
+      "Normal Jedah",
+      "Regular Jedah",
+      "jedah"
     ],
     "HARD_ALT_NAME": [
       "oliver",
@@ -23273,11 +24004,18 @@
       "F Hardin",
       "F Coyote",
       "Fardin",
-      "Fallen Coyote"
+      "Fallen Coyote",
+      "Priest of Duma",
+      "Jedah: Priest of Duma",
+      "Base Jedah",
+      "Normal Jedah",
+      "Regular Jedah",
+      "jedah"
     ],
     "heroes": {
       "hardin": "<:Blue_Lance:1124845569496584302>Hardin",
       "hardin2": "<:Blue_Lance:1124845569496584302>Fallen Hardin",
+      "jedah": "<:Red_Tome:1124846175577710642>Jedah",
       "oliver": "<:Blue_Tome:1124845593211191297>Oliver",
       "walhart": "<:Green_Axe:1124845885277343754>Walhart"
     },
@@ -23369,7 +24107,20 @@
       "Hubert: Sinister Servant",
       "Sinister Servant",
       "Base Hubert",
-      "Normal Hubert"
+      "Normal Hubert",
+      "Crimson Schemer",
+      "Hubert: Crimson Schemer",
+      "Valentine's Hubert",
+      "Valentines Hubert",
+      "Valentine Hubert",
+      "hubert2",
+      "Focused Firstborn",
+      "Xander: Focused Firstborn",
+      "Young Xander",
+      "Baby Xander",
+      "Child Xander",
+      "Y Xander",
+      "xander6"
     ],
     "HARD_ALT_NAME": [
       "tobin",
@@ -23397,12 +24148,27 @@
       "hubert1",
       "Sinister Servant",
       "Base Hubert",
-      "Normal Hubert"
+      "Normal Hubert",
+      "Crimson Schemer",
+      "Hubert: Crimson Schemer",
+      "Valentine's Hubert",
+      "Valentines Hubert",
+      "Valentine Hubert",
+      "hubert2",
+      "Focused Firstborn",
+      "Xander: Focused Firstborn",
+      "Young Xander",
+      "Baby Xander",
+      "Child Xander",
+      "Y Xander",
+      "xander6"
     ],
     "heroes": {
       "ares": "<:Red_Sword:1124846201070698536>Ares",
       "hubert": "<:Red_Tome:1124846175577710642>Hubert",
-      "tobin": "<:Red_Sword:1124846201070698536>Tobin"
+      "hubert2": "<:Blue_Tome:1124845593211191297>Valentines Hubert",
+      "tobin": "<:Red_Sword:1124846201070698536>Tobin",
+      "xander6": "<:Red_Sword:1124846201070698536>Young Xander"
     },
     "name": "Robbie Daymond"
   },
@@ -24242,7 +25008,11 @@
       "Nino: Fang's Heart",
       "Attuned Nino",
       "Attune Nino",
-      "nino5"
+      "nino5",
+      "Resplendent Nino",
+      "Resp Nino",
+      "R Nino",
+      "Nino (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "kagero",
@@ -24402,7 +25172,11 @@
       "Attuned Nino",
       "Attune Nino",
       "nino5",
-      "nino5"
+      "nino5",
+      "Resplendent Nino",
+      "Resp Nino",
+      "R Nino",
+      "Nino (Resplendent)"
     ],
     "heroes": {
       "fae": "<:Green_Breath:1124845770978361425>Fae",
@@ -24419,6 +25193,7 @@
       "nina2": "<:Colorless_Dagger:1124845658617155734>Duo Nina",
       "nino": "<:Green_Tome:1124845959873036289>Nino",
       "nino2": "<:Green_Tome:1124845959873036289>Pegasus Nino",
+      "nino2R": "<:Green_Tome:1124845959873036289>Pegasus Nino (Resplendent)",
       "nino3": "<:Blue_Tome:1124845593211191297>Winter Nino",
       "nino4": "<:Red_Tome:1124846175577710642>Khadein Nino",
       "nino5": "<:Green_Dagger:1124845796169351320>Attuned Nino",
@@ -25360,7 +26135,17 @@
       "Fallen Edelgard",
       "Fallen Edel",
       "Flavia: Bold Bride",
-      "Harmonized Edelgard"
+      "Harmonized Edelgard",
+      "Adorned Eagle",
+      "Edelgard: Adorned Eagle",
+      "Valentine's Edelgard",
+      "Valentines Edelgard",
+      "Valentine Edelgard",
+      "edelgard7",
+      "Resplendent Edelgard",
+      "Resp Edelgard",
+      "R Edelgard",
+      "Edelgard (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "S Edelgard",
@@ -25467,7 +26252,17 @@
       "Harmonic Edel",
       "flavia2",
       "edelgardr1",
-      "S Edel"
+      "S Edel",
+      "Adorned Eagle",
+      "Edelgard: Adorned Eagle",
+      "Valentine's Edelgard",
+      "Valentines Edelgard",
+      "Valentine Edelgard",
+      "edelgard7",
+      "Resplendent Edelgard",
+      "Resp Edelgard",
+      "R Edelgard",
+      "Edelgard (Resplendent)"
     ],
     "heroes": {
       "edelgard": "<:Green_Axe:1124845885277343754>Edelgard",
@@ -25476,6 +26271,8 @@
       "edelgard4": "<:Colorless_Beast:1124845615935918110>Fallen Edelgard",
       "edelgard5": "<:Red_Sword:1124846201070698536>Harmonic Edelgard",
       "edelgard6": "<:Blue_Lance:1124845569496584302>Winter Edelgard",
+      "edelgard7": "<:Green_Axe:1124845885277343754>Valentines Edelgard",
+      "edelgardR": "<:Green_Axe:1124845885277343754>Edelgard (Resplendent)",
       "flavia": "<:Red_Sword:1124846201070698536>Flavia",
       "flavia2": "<:Red_Sword:1124846201070698536>Bridal Flavia",
       "miriel": "<:Blue_Tome:1124845593211191297>Miriel"
@@ -26721,7 +27518,13 @@
       "Resplendent Micaiah",
       "Resp Micaiah",
       "R Micaiah",
-      "Micaiah (Resplendent)"
+      "Micaiah (Resplendent)",
+      "Source of Wisdom",
+      "Rune: Source of Wisdom",
+      "Base Rune",
+      "Normal Rune",
+      "Regular Rune",
+      "rune"
     ],
     "HARD_ALT_NAME": [
       "micaiah",
@@ -26785,7 +27588,13 @@
       "Resplendent Micaiah",
       "Resp Micaiah",
       "R Micaiah",
-      "Micaiah (Resplendent)"
+      "Micaiah (Resplendent)",
+      "Source of Wisdom",
+      "Rune: Source of Wisdom",
+      "Base Rune",
+      "Normal Rune",
+      "Regular Rune",
+      "rune"
     ],
     "heroes": {
       "manuela": "<:Red_Sword:1124846201070698536>Winter Manuela",
@@ -26797,7 +27606,8 @@
       "micaiah5": "<:Colorless_Tome:1124845725960904734>Legendary Micaiah",
       "micaiah6": "<:Colorless_Tome:1124845725960904734>Summer Micaiah",
       "micaiah7": "<:Green_Tome:1124845959873036289>Attuned Micaiah",
-      "micaiahR": "<:Blue_Tome:1124845593211191297>Micaiah (Resplendent)"
+      "micaiahR": "<:Blue_Tome:1124845593211191297>Micaiah (Resplendent)",
+      "rune": "<:Colorless_Tome:1124845725960904734>Rune"
     },
     "name": "Veronica Taylor"
   },
@@ -27022,6 +27832,8 @@
       "Fiery Lyn",
       "Fire Lyndis",
       "Flame Tribe Lindis",
+      "Florilyn",
+      "Florlyn",
       "Lyn: Ninja-Friend Duo",
       "Normal Brammimmond",
       "Halloween Sofiya",
@@ -27078,7 +27890,14 @@
       "Y Emmeryn",
       "Baby Emmeryn",
       "Child Emmeryn",
-      "emmeryn2"
+      "emmeryn2",
+      "Of Blazing",
+      "Lyn: Of Blazing",
+      "Sniper Lyn",
+      "Emblem Lyn",
+      "Engage Lyn",
+      "E Lyn",
+      "lyn9"
     ],
     "HARD_ALT_NAME": [
       "Bride of the Plains",
@@ -27435,7 +28254,14 @@
       "Y Emmeryn",
       "Baby Emmeryn",
       "Child Emmeryn",
-      "emmeryn2"
+      "emmeryn2",
+      "Of Blazing",
+      "Lyn: Of Blazing",
+      "Sniper Lyn",
+      "Emblem Lyn",
+      "Engage Lyn",
+      "E Lyn",
+      "lyn9"
     ],
     "heroes": {
       "bramimond": "<:Colorless_Tome:1124845725960904734>Bramimond",
@@ -27449,6 +28275,7 @@
       "lyn6": "<:Blue_Bow:1124845525695475845>Summer Lyn",
       "lyn7": "<:Colorless_Dagger:1124845658617155734>Duo Lyn",
       "lyn8": "<:Blue_Lance:1124845569496584302>Flame Lyn",
+      "lyn9": "<:Green_Bow:1124845936426897428>Emblem Lyn",
       "lynR": "<:Red_Sword:1124846201070698536>Lyn (Resplendent)",
       "maria": "<:Colorless_Staff:1124845704444137592>Maria",
       "maria2": "<:Green_Axe:1124845885277343754>Spring Maria",
@@ -27509,7 +28336,13 @@
       "Young Heanius",
       "Child Heanius",
       "Mini Heanius",
-      "Baby Heanius"
+      "Baby Heanius",
+      "New Year's Aim",
+      "Innes: New Year's Aim",
+      "New Year Innes",
+      "New Years Innes",
+      "NY Innes",
+      "innes4"
     ],
     "HARD_ALT_NAME": [
       "innes",
@@ -27580,13 +28413,20 @@
       "Young Heanius",
       "Child Heanius",
       "Mini Heanius",
-      "Baby Heanius"
+      "Baby Heanius",
+      "New Year's Aim",
+      "Innes: New Year's Aim",
+      "New Year Innes",
+      "New Years Innes",
+      "NY Innes",
+      "innes4"
     ],
     "heroes": {
       "arvis": "<:Red_Tome:1124846175577710642>Arvis",
       "innes": "<:Colorless_Bow:1124845636659982457>Innes",
       "innes2": "<:Green_Axe:1124845885277343754>Summer Innes",
       "innes3": "<:Colorless_Bow:1124845636659982457>Young Innes",
+      "innes4": "<:Colorless_Bow:1124845636659982457>Innes",
       "innesR": "<:Colorless_Bow:1124845636659982457>Innes (Resplendent)",
       "kaze": "<:Colorless_Dagger:1124845658617155734>Kaze"
     },
@@ -27896,7 +28736,16 @@
       "Bride Marth",
       "Valentine Eliwood",
       "Mini Malik",
-      "Normal Kisaragi"
+      "Normal Kisaragi",
+      "Resplendent Eliwood",
+      "Resp Eliwood",
+      "R Eliwood",
+      "Eliwood (Resplendent)",
+      "Love and Courage",
+      "Marth: Love and Courage",
+      "duo Marth 2",
+      "DMarth2",
+      "marth8"
     ],
     "HARD_ALT_NAME": [
       "Of Beginnings",
@@ -28140,7 +28989,16 @@
       "marth1",
       "Mini Malik",
       "Normal Kisaragi",
-      "M Brammimmond"
+      "M Brammimmond",
+      "Resplendent Eliwood",
+      "Resp Eliwood",
+      "R Eliwood",
+      "Eliwood (Resplendent)",
+      "Love and Courage",
+      "Marth: Love and Courage",
+      "duo Marth 2",
+      "DMarth2",
+      "marth8"
     ],
     "heroes": {
       "bramimond": "<:Colorless_Tome:1124845725960904734>Bramimond",
@@ -28148,6 +29006,7 @@
       "eliwood2": "<:Blue_Lance:1124845569496584302>Valentines Eliwood",
       "eliwood3": "<:Red_Sword:1124846201070698536>Legendary Eliwood",
       "eliwood4": "<:Blue_Lance:1124845569496584302>Brave Eliwood",
+      "eliwood4R": "<:Blue_Lance:1124845569496584302>Brave Eliwood (Resplendent)",
       "eliwood5": "<:Red_Sword:1124846201070698536>Young Eliwood",
       "eliwoodR": "<:Red_Sword:1124846201070698536>Eliwood (Resplendent)",
       "kiragi": "<:Colorless_Bow:1124845636659982457>Kiragi",
@@ -28158,6 +29017,7 @@
       "marth5": "<:Red_Sword:1124846201070698536>Young Marth",
       "marth6": "<:Red_Sword:1124846201070698536>Brave Marth",
       "marth7": "<:Red_Sword:1124846201070698536>Emblem Marth",
+      "marth8": "<:Red_Sword:1124846201070698536> Marth",
       "marthR": "<:Red_Sword:1124846201070698536>Marth (Resplendent)",
       "merric": "<:Green_Tome:1124845959873036289>Merric",
       "merric2": "<:Green_Tome:1124845959873036289>Young Merric",
@@ -28753,7 +29613,8 @@
   },
   "bobcarter": {
     "heroes": {
-      "jarod": "<:Blue_Lance:1124845569496584302>Jarod"
+      "jarod": "<:Blue_Lance:1124845569496584302>Jarod",
+      "laeradr": "<:Colorless_Beast:1124845615935918110>L\u00e6ra\u00f0r"
     },
     "name": "Bob Carter",
     "ALT_NAME": [
@@ -28762,7 +29623,13 @@
       "Regular Jarod",
       "Base Jarod",
       "Normal Jarod",
-      "jarod"
+      "jarod",
+      "Quieting Heart",
+      "L\u00e6ra\u00f0r: Quieting Heart",
+      "Base L\u00e6ra\u00f0r",
+      "Normal L\u00e6ra\u00f0r",
+      "Regular L\u00e6ra\u00f0r",
+      "laeradr"
     ],
     "HARD_ALT_NAME": [
       "Nevassa General",
@@ -28770,7 +29637,13 @@
       "Regular Jarod",
       "Base Jarod",
       "Normal Jarod",
-      "jarod"
+      "jarod",
+      "Quieting Heart",
+      "L\u00e6ra\u00f0r: Quieting Heart",
+      "Base L\u00e6ra\u00f0r",
+      "Normal L\u00e6ra\u00f0r",
+      "Regular L\u00e6ra\u00f0r",
+      "laeradr"
     ]
   },
   "michaelsorich": {
@@ -28895,20 +29768,41 @@
   },
   "catprotano": {
     "heroes": {
-      "heidrun": "<:Green_Beast:1124845912385138738>Hei\u00f0r\u00fan"
+      "heidrun": "<:Green_Beast:1124845912385138738>Hei\u00f0r\u00fan",
+      "heidrun2": "<:Colorless_Tome:1124845725960904734>New Year Hei\u00f0r\u00fan"
     },
     "name": "Cat Protano",
     "ALT_NAME": [
       "Healing Nectar",
       "Hei\u00f0r\u00fan: Healing Nectar",
       "heidrun",
-      "heithrun"
+      "heithrun",
+      "Sisters of Healing",
+      "Hei\u00f0r\u00fan: Sisters of Healing",
+      "New Year Hei\u00f0r\u00fan",
+      "New Years Hei\u00f0r\u00fan",
+      "NY Hei\u00f0r\u00fan",
+      "New Year Heidrun",
+      "New Years Heidrun",
+      "NY Heidrun",
+      "hei\u00f0r\u00fan2",
+      "heidrun2"
     ],
     "HARD_ALT_NAME": [
       "Healing Nectar",
       "Hei\u00f0r\u00fan: Healing Nectar",
       "heidrun",
-      "heithrun"
+      "heithrun",
+      "Sisters of Healing",
+      "Hei\u00f0r\u00fan: Sisters of Healing",
+      "New Year Hei\u00f0r\u00fan",
+      "New Years Hei\u00f0r\u00fan",
+      "NY Hei\u00f0r\u00fan",
+      "New Year Heidrun",
+      "New Years Heidrun",
+      "NY Heidrun",
+      "hei\u00f0r\u00fan2",
+      "heidrun2"
     ]
   },
   "kenn": {
@@ -28948,7 +29842,8 @@
   },
   "justinelee": {
     "heroes": {
-      "hraesvelgr": "<:Blue_Beast:1124845338688233575>Hr\u00e6svelgr"
+      "hraesvelgr": "<:Blue_Beast:1124845338688233575>Hr\u00e6svelgr",
+      "hraesvelgr2": "<:Green_Beast:1124845912385138738>New Year Hr\u00e6svelgr"
     },
     "name": "Justine Lee",
     "ALT_NAME": [
@@ -28969,7 +29864,16 @@
       "M Hraesvelgr",
       "Mythical Hraesvelgr",
       "Legendary Hraesvelgr",
-      "hraesvelgr"
+      "hraesvelgr",
+      "Wings of Healing",
+      "Hr\u00e6svelgr: Wings of Healing",
+      "New Year Hr\u00e6svelgr",
+      "New Years Hr\u00e6svelgr",
+      "NY Hr\u00e6svelgr",
+      "New Year Hraesvelgr",
+      "New Years Hraesvelgr",
+      "NY Hraesvelgr",
+      "hraesvelgr2"
     ],
     "HARD_ALT_NAME": [
       "Quieting Blade",
@@ -28989,7 +29893,16 @@
       "M Hraesvelgr",
       "Mythical Hraesvelgr",
       "Legendary Hraesvelgr",
-      "hraesvelgr"
+      "hraesvelgr",
+      "Wings of Healing",
+      "Hr\u00e6svelgr: Wings of Healing",
+      "New Year Hr\u00e6svelgr",
+      "New Years Hr\u00e6svelgr",
+      "NY Hr\u00e6svelgr",
+      "New Year Hraesvelgr",
+      "New Years Hraesvelgr",
+      "NY Hraesvelgr",
+      "hraesvelgr2"
     ]
   },
   "coryyee": {
@@ -29112,6 +30025,536 @@
       "Rearm pjazi",
       "Arm pjazi",
       "pjazi"
+    ]
+  },
+  "notyetrecorded": {
+    "heroes": {
+      "alear6": "<:Blue_Breath:1124845312637403236>Winter Duo Alear",
+      "alm5": "<:Colorless_Bow:1124845636659982457>Attuned Alm",
+      "eik\u00feyrnir2": "<:Blue_Beast:1124845338688233575>Winter Eik\u00feyrnir",
+      "fomortiis2": "<:Red_Beast:1124846309208248381>Winter Fomortiis",
+      "rhea4": "<:Colorless_Breath:1124845679076978798>Valentines Rhea"
+    },
+    "name": "Not yet recorded.",
+    "ALT_NAME": [
+      "Dark of Night",
+      "Fomortiis: Dark of Night",
+      "Winter Fomortiis",
+      "Christmas Fomortiis",
+      "W Fomortiis",
+      "fomortiis2",
+      "Gifted Dragons",
+      "Alear: Gifted Dragons",
+      "Winter Alear",
+      "Winter Duo Alear",
+      "Christmas Alear",
+      "Christmas Duo Alear",
+      "W Alear",
+      "alear6",
+      "Blessed Strength",
+      "Eik\u00feyrnir: Blessed Strength",
+      "Winter Eik\u00feyrnir",
+      "Winter Eikthyrnir",
+      "Winter Eiki",
+      "Christmas Eik\u00feyrnir",
+      "Christmas Eikthyrnir",
+      "Christmas Eiki",
+      "W Eik\u00feyrnir",
+      "W Eikthyrnir",
+      "W Eiki",
+      "eik\u00feyrnir2",
+      "Aura of Love",
+      "Rhea: Aura of Love",
+      "Valentine's Rhea",
+      "Valentines Rhea",
+      "Valentine Rhea",
+      "Duo Rhea",
+      "rhea4",
+      "Powerful Resolve",
+      "Alm: Powerful Resolve",
+      "Attuned Alm",
+      "A!Alm",
+      "alm5"
+    ],
+    "HARD_ALT_NAME": [
+      "Dark of Night",
+      "Fomortiis: Dark of Night",
+      "Winter Fomortiis",
+      "Christmas Fomortiis",
+      "W Fomortiis",
+      "fomortiis2",
+      "Gifted Dragons",
+      "Alear: Gifted Dragons",
+      "Winter Alear",
+      "Winter Duo Alear",
+      "Christmas Alear",
+      "Christmas Duo Alear",
+      "W Alear",
+      "alear6",
+      "Blessed Strength",
+      "Eik\u00feyrnir: Blessed Strength",
+      "Winter Eik\u00feyrnir",
+      "Winter Eikthyrnir",
+      "Winter Eiki",
+      "Christmas Eik\u00feyrnir",
+      "Christmas Eikthyrnir",
+      "Christmas Eiki",
+      "W Eik\u00feyrnir",
+      "W Eikthyrnir",
+      "W Eiki",
+      "eik\u00feyrnir2",
+      "Aura of Love",
+      "Rhea: Aura of Love",
+      "Valentine's Rhea",
+      "Valentines Rhea",
+      "Valentine Rhea",
+      "Duo Rhea",
+      "rhea4",
+      "Powerful Resolve",
+      "Alm: Powerful Resolve",
+      "Attuned Alm",
+      "A!Alm",
+      "alm5"
+    ]
+  },
+  "anjalikunapaneni": {
+    "heroes": {
+      "nidhoggr": "<:Red_Beast:1124846309208248381>N\u00ed\u00f0h\u00f6ggr"
+    },
+    "name": "Anjali Kunapaneni",
+    "ALT_NAME": [
+      "Quieting Dose",
+      "N\u00ed\u00f0h\u00f6ggr: Quieting Dose",
+      "Base N\u00ed\u00f0h\u00f6ggr",
+      "Normal N\u00ed\u00f0h\u00f6ggr",
+      "Regular N\u00ed\u00f0h\u00f6ggr",
+      "nidhoggr"
+    ],
+    "HARD_ALT_NAME": [
+      "Quieting Dose",
+      "N\u00ed\u00f0h\u00f6ggr: Quieting Dose",
+      "Base N\u00ed\u00f0h\u00f6ggr",
+      "Normal N\u00ed\u00f0h\u00f6ggr",
+      "Regular N\u00ed\u00f0h\u00f6ggr",
+      "nidhoggr"
+    ]
+  },
+  "hikasayoko": {
+    "heroes": {
+      "leila3": "<:Colorless_Dagger:1124845658617155734>Rearmed Leila"
+    },
+    "name": "Hikasa Yoko (\u65e5\u7b20\u967d\u5b50)",
+    "ALT_NAME": [
+      "Superb Shadow",
+      "Leila: Superb Shadow",
+      "Rearmed Leila",
+      "Rearm Leila",
+      "Arm Leila",
+      "leila3"
+    ],
+    "HARD_ALT_NAME": [
+      "Superb Shadow",
+      "Leila: Superb Shadow",
+      "Rearmed Leila",
+      "Rearm Leila",
+      "Arm Leila",
+      "leila3"
+    ]
+  },
+  "byronpatrick": {
+    "heroes": {
+      "uther": "<:Green_Axe:1124845885277343754>Uther"
+    },
+    "name": "Byron Patrick",
+    "ALT_NAME": [
+      "Frugal Militarist",
+      "Uther: Frugal Militarist",
+      "Base Uther",
+      "Normal Uther",
+      "Regular Uther",
+      "Hector's Brother",
+      "uther"
+    ],
+    "HARD_ALT_NAME": [
+      "Frugal Militarist",
+      "Uther: Frugal Militarist",
+      "Base Uther",
+      "Normal Uther",
+      "Regular Uther",
+      "Hector's Brother",
+      "uther"
+    ]
+  },
+  "toyosakiaki": {
+    "heroes": {
+      "nidhoggr2": "<:Blue_Beast:1124845338688233575>New Year N\u00ed\u00f0h\u00f6ggr"
+    },
+    "name": "Toyosaki Aki (\u8c4a\u5d0e\u611b\u751f)",
+    "ALT_NAME": [
+      "Daze of Healing",
+      "N\u00ed\u00f0h\u00f6ggr: Daze of Healing",
+      "New Year N\u00ed\u00f0h\u00f6ggr",
+      "New Years N\u00ed\u00f0h\u00f6ggr",
+      "NY N\u00ed\u00f0h\u00f6ggr",
+      "New Year Nidhoggr",
+      "New Years Nidhoggr",
+      "NY Nidhoggr",
+      "nidhoggr2"
+    ],
+    "HARD_ALT_NAME": [
+      "Daze of Healing",
+      "N\u00ed\u00f0h\u00f6ggr: Daze of Healing",
+      "New Year N\u00ed\u00f0h\u00f6ggr",
+      "New Years N\u00ed\u00f0h\u00f6ggr",
+      "NY N\u00ed\u00f0h\u00f6ggr",
+      "New Year Nidhoggr",
+      "New Years Nidhoggr",
+      "NY Nidhoggr",
+      "nidhoggr2"
+    ]
+  },
+  "kamrannikhad": {
+    "heroes": {
+      "oswin": "<:Blue_Lance:1124845569496584302>Oswin"
+    },
+    "name": "Kamran Nikhad",
+    "ALT_NAME": [
+      "Impregnable Knight",
+      "Oswin: Impregnable Knight",
+      "Base Oswin",
+      "Normal Oswin",
+      "Regular Oswin",
+      "\ud83e\udec3",
+      "oswin"
+    ],
+    "HARD_ALT_NAME": [
+      "Impregnable Knight",
+      "Oswin: Impregnable Knight",
+      "Base Oswin",
+      "Normal Oswin",
+      "Regular Oswin",
+      "\ud83e\udec3",
+      "oswin"
+    ]
+  },
+  "colleenclinkenbeard": {
+    "heroes": {
+      "vaida": "<:Blue_Lance:1124845569496584302>Vaida"
+    },
+    "name": "Colleen Clinkenbeard",
+    "ALT_NAME": [
+      "Dracofang General",
+      "Vaida: Dracofang General",
+      "Base Vaida",
+      "Normal Vaida",
+      "Regular Vaida",
+      "vaida"
+    ],
+    "HARD_ALT_NAME": [
+      "Dracofang General",
+      "Vaida: Dracofang General",
+      "Base Vaida",
+      "Normal Vaida",
+      "Regular Vaida",
+      "vaida"
+    ]
+  },
+  "jonathandavidbullock": {
+    "heroes": {
+      "chulainn": "<:Red_Sword:1124846201070698536>Chulainn"
+    },
+    "name": "Jonathan David Bullock",
+    "ALT_NAME": [
+      "Unbeaten Warrior",
+      "Chulainn: Unbeaten Warrior",
+      "Base Chulainn",
+      "Normal Chulainn",
+      "Regular Chulainn",
+      "chulainn",
+      "holyn"
+    ],
+    "HARD_ALT_NAME": [
+      "Unbeaten Warrior",
+      "Chulainn: Unbeaten Warrior",
+      "Base Chulainn",
+      "Normal Chulainn",
+      "Regular Chulainn",
+      "chulainn",
+      "holyn"
+    ]
+  },
+  "kanashimanuki": {
+    "heroes": {
+      "edain": "<:Colorless_Staff:1124845704444137592>Edain"
+    },
+    "name": "Kana Shimanuki",
+    "ALT_NAME": [
+      "Lady of Yngvi",
+      "Edain: Lady of Yngvi",
+      "Base Edain",
+      "Normal Edain",
+      "Regular Edain",
+      "edain",
+      "aideen"
+    ],
+    "HARD_ALT_NAME": [
+      "Lady of Yngvi",
+      "Edain: Lady of Yngvi",
+      "Base Edain",
+      "Normal Edain",
+      "Regular Edain",
+      "edain",
+      "aideen"
+    ]
+  },
+  "rymckeand": {
+    "heroes": {
+      "midir": "<:Blue_Bow:1124845525695475845>Midir"
+    },
+    "name": "Ry McKeand",
+    "ALT_NAME": [
+      "Midir: Archer of Yngvi",
+      "Base Midir",
+      "Normal Midir",
+      "Regular Midir",
+      "midir",
+      "mid"
+    ],
+    "HARD_ALT_NAME": [
+      "Midir: Archer of Yngvi",
+      "Base Midir",
+      "Normal Midir",
+      "Regular Midir",
+      "midir",
+      "mid"
+    ]
+  },
+  "kibawalker": {
+    "heroes": {
+      "dew": "<:Red_Dagger:1124846223518605324>Dew"
+    },
+    "name": "Kiba Walker",
+    "ALT_NAME": [
+      "Benevolent Thief",
+      "Dew: Benevolent Thief",
+      "Base Dew",
+      "Normal Dew",
+      "Regular Dew",
+      "dew"
+    ],
+    "HARD_ALT_NAME": [
+      "Benevolent Thief",
+      "Dew: Benevolent Thief",
+      "Base Dew",
+      "Normal Dew",
+      "Regular Dew",
+      "dew"
+    ]
+  },
+  "richardtatum": {
+    "heroes": {
+      "athos": "<:Blue_Tome:1124845593211191297>Athos"
+    },
+    "name": "Richard Tatum",
+    "ALT_NAME": [
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic Athos",
+      "M athos"
+    ],
+    "HARD_ALT_NAME": [
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos",
+      "Omniscient One",
+      "Athos: Omniscient One",
+      "Base Athos",
+      "Normal Athos",
+      "Regular Athos",
+      "athos",
+      "mythic athos",
+      "m athos"
+    ]
+  },
+  "ychang": {
+    "heroes": {
+      "rafal": "<:Red_Breath:1124846247673610240>Rafal"
+    },
+    "name": "Y. Chang",
+    "ALT_NAME": [
+      "Atoning Dragon",
+      "Rafal: Atoning Dragon",
+      "Base Rafal",
+      "Normal Rafal",
+      "Regular Rafal",
+      "rafal"
+    ],
+    "HARD_ALT_NAME": [
+      "Atoning Dragon",
+      "Rafal: Atoning Dragon",
+      "Base Rafal",
+      "Normal Rafal",
+      "Regular Rafal",
+      "rafal"
+    ]
+  },
+  "": {
+    "heroes": {
+      "leo6": "<:Red_Tome:1124846175577710642>Young Leo",
+      "mae2": "<:Green_Tome:1124845959873036289>Spring Mae",
+      "marth8": "<:Red_Sword:1124846201070698536> Marth"
+    },
+    "name": "\u2014",
+    "ALT_NAME": [
+      "Spring Cheer",
+      "Mae: Spring Cheer",
+      "Spring Mae",
+      "Easter Mae",
+      "S Mae",
+      "mae2",
+      "Dark Sprout",
+      "Leo: Dark Sprout",
+      "Young Leo",
+      "Baby Leo",
+      "Child Leo",
+      "Y Leo",
+      "leo6",
+      "Love and Courage",
+      "Marth: Love and Courage",
+      "duo Marth 2",
+      "DMarth2",
+      "marth8"
+    ],
+    "HARD_ALT_NAME": [
+      "Spring Cheer",
+      "Mae: Spring Cheer",
+      "Spring Mae",
+      "Easter Mae",
+      "S Mae",
+      "mae2",
+      "Dark Sprout",
+      "Leo: Dark Sprout",
+      "Young Leo",
+      "Baby Leo",
+      "Child Leo",
+      "Y Leo",
+      "leo6",
+      "Love and Courage",
+      "Marth: Love and Courage",
+      "duo Marth 2",
+      "DMarth2",
+      "marth8"
+    ]
+  },
+  "kurtbicknell": {
+    "heroes": {
+      "gotoh2": "<:Red_Tome:1124846175577710642>Young Gotoh"
+    },
+    "name": "Kurt Bicknell",
+    "ALT_NAME": [
+      "Apostle of Naga",
+      "Gotoh: Apostle of Naga",
+      "Young Gotoh",
+      "Y Gotoh",
+      "gotoh2",
+      "Apostle of Naga",
+      "Gotoh: Apostle of Naga",
+      "Young Gotoh",
+      "Y Gotoh",
+      "gotoh2"
+    ],
+    "HARD_ALT_NAME": [
+      "Apostle of Naga",
+      "Gotoh: Apostle of Naga",
+      "Young Gotoh",
+      "Y Gotoh",
+      "gotoh2",
+      "Apostle of Naga",
+      "Gotoh: Apostle of Naga",
+      "Young Gotoh",
+      "Y Gotoh",
+      "gotoh2"
     ]
   }
 }

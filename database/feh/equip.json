@@ -24040,7 +24040,7 @@
     },
     "refine": false
   },
-  "banshee\u03b8": {
+  "bansheeth": {
     "name": "Banshee \u0398",
     "bonus": {
       "atk": 14
@@ -36450,6 +36450,90 @@
     "bonus": {
       "atk": 16,
       "hp": 3
+    },
+    "refine": false
+  },
+  "arcanefellarts": {
+    "name": "Arcane Fell Arts (Unrefined)",
+    "bonus": {
+      "atk": 16
+    },
+    "refine": "Arcane Fell Arts"
+  },
+  "arcanefellartsatk": {
+    "name": "Arcane Fell Arts (+Atk)",
+    "bonus": {
+      "atk": 18,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellartsspd": {
+    "name": "Arcane Fell Arts (+Spd)",
+    "bonus": {
+      "atk": 16,
+      "spd": 3,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellartsdef": {
+    "name": "Arcane Fell Arts (+Def)",
+    "bonus": {
+      "atk": 16,
+      "def": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellartsres": {
+    "name": "Arcane Fell Arts (+Res)",
+    "bonus": {
+      "atk": 16,
+      "res": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellstone": {
+    "name": "Arcane Fellstone (Unrefined)",
+    "bonus": {
+      "atk": 16
+    },
+    "refine": "Arcane Fellstone"
+  },
+  "arcanefellstoneatk": {
+    "name": "Arcane Fellstone (+Atk)",
+    "bonus": {
+      "atk": 18,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellstonespd": {
+    "name": "Arcane Fellstone (+Spd)",
+    "bonus": {
+      "atk": 16,
+      "spd": 3,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellstonedef": {
+    "name": "Arcane Fellstone (+Def)",
+    "bonus": {
+      "atk": 16,
+      "def": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "arcanefellstoneres": {
+    "name": "Arcane Fellstone (+Res)",
+    "bonus": {
+      "atk": 16,
+      "res": 4,
+      "hp": 5
     },
     "refine": false
   }
