@@ -1,12 +1,22 @@
 import requests
 import maps
-import datetime
 from datetime import datetime
 from bs4 import BeautifulSoup
 import json
 import portrait
+import re
 import utility
 
+POSSIBLE_BLESSINGS = [  #in lowercase plz
+    "fire",
+    "water",
+    "wind",
+    "earth",
+    "light",
+    "dark",
+    "astra",
+    "anima"
+]
 
 obj = {}
 
@@ -29,18 +39,25 @@ def determine_key(name):
 
     return try_key, ref
 
-def scrape_page(page_name):
-    maindis = ""
+def scrape_page(page_name, provided_alts=None, version=None):
+    if provided_alts is None:
+        alts = ["Base", "Normal", "Regular"]
+    else:
+        alts = provided_alts.copy()
+    if version is None:
+        book = datetime.now().year - 2016
+        chapter = datetime.now().month
+        if chapter == 12:
+            chapter = 0
+            book += 1
+        version = f"{book}.{chapter}"
 
-    alts = [
-        "Base",
-        "Normal",
-        "Regular"
-    ]   
+    maindis = ""
 
     with open('templates/blank.json', 'r') as f:
         template = json.load(f)
     blank = template
+    blank['version'] = version
     # Follow the same steps for feheroes.fandom
     fandom = requests.get(f'https://feheroes.fandom.com{page_name}')
     soup = BeautifulSoup(fandom.text, 'html.parser')
@@ -68,13 +85,22 @@ def scrape_page(page_name):
     blank['artist'] = art[5]
     blank['description'] = list(wiki_info[2].stripped_strings)[1]
 
-    rarity = list(wiki_info[3].stripped_strings)
+    # This doesn't appear in wiki_info, so we have to grab it from the whole mess of soup. It's a page category.
+    if "Female units" in soup.text:
+        blank['gender'] = 'F'
+    if "Male units" in soup.text:
+        if blank['gender']:
+            # We got both? Duo maybe? Dunno what the protocol is, marking blank.
+            blank['gender'] = ''
+        else:
+            blank['gender'] = 'M'
 
+    rarity = list(wiki_info[3].stripped_strings)
 
     if 'Rearmed' in rarity:
         blank['type'] = 'rearmed'
         blank['pool'] = 'focus'
-        maindis = 'Rearmed '
+        maindis = 'Rearmed'
         alts.append('Rearmed')
         alts.append('Rearm')
         alts.append('Arm')
@@ -82,13 +108,13 @@ def scrape_page(page_name):
     if 'Attuned' in rarity:
         blank['type'] = 'attuned'
         blank['pool'] = 'focus'
-        maindis = 'Attuned '
+        maindis = 'Attuned'
         alts.append('Attuned')
         blank['rarity'] = 5
     if 'Aided' in rarity:
         blank['type'] = 'aided'
         blank['pool'] = 'focus'
-        maindis = 'Aided '
+        maindis = 'Aided'
         alts.append('Aided')
         alts.append('Aid')
         blank['rarity'] = 5
@@ -98,13 +124,11 @@ def scrape_page(page_name):
         alts.append('Ascended')
         alts.append('Ascendant')
         alts.append('Ascendent')
-        maindis = 'Ascended '
+        maindis = 'Ascended'
         blank['rarity'] = 5
-
     if 'Legendary' in rarity or 'Mythic' in rarity:
         blank['type'] = 'legendary'
         blank['pool'] = 'legend'
-
         blank['rarity'] = 5
     if 'Emblem' in rarity:
         blank['type'] = 'emblem'
@@ -112,7 +136,7 @@ def scrape_page(page_name):
         alts.append('Emblem')
         alts.append('Engage')
         alts.append('E')
-        maindis = 'Emblem '
+        maindis = 'Emblem'
         blank['rarity'] = 5
     if 'Special' in rarity:
         blank['pool'] = 'seasonal'
@@ -124,6 +148,11 @@ def scrape_page(page_name):
     if 'Tempest Trials' in rarity:
         blank['pool'] = 'grail'
         blank['rarity'] = 4
+
+    if min(rarity).isdigit() and 1 <= int(min(rarity)) <= 5:
+        blank['rarity'] = int(min(rarity))
+    if not blank['rarity']:
+        print(f'WARN: Could not detect the rarity of {blank['name']}! Be sure to fill it in manually.')
 
     # Next up, find the weapon type. Start by finding the release date
     for i in wiki_info:
@@ -138,7 +167,10 @@ def scrape_page(page_name):
             if len(strings) >= 5:
                 blank['voice'] = (strings[2] + ' ' + strings[3] + ' ' + strings[4])
             else:
-                blank['voice'] = strings[2]
+                try:
+                    blank['voice'] = strings[2]
+                except IndexError:
+                    blank['voice'] = "Not yet recorded."
         if "Entry" in i.text:
             strings = list(i.stripped_strings)
             blank['origin'] = strings[1]
@@ -146,15 +178,6 @@ def scrape_page(page_name):
             strings = list(i.stripped_strings)
             strings.pop(0)
             blank['origin'] = ' + '.join(strings)
-        if "Version" in i.text:
-            strings = list(i.stripped_strings)
-            ver = strings[1].split('.')[0]
-
-            month = datetime.now().month
-            if (month == 12):
-                month = 0
-            
-            blank['version'] = ver + '.' + str(month)
         if "Internal" in i.text and 'Enemy' not in i.text:
             strings = list(i.stripped_strings)
             blank['internal_id'] = strings[1]
@@ -162,18 +185,19 @@ def scrape_page(page_name):
         if "Legendary Effect" in i.text:
             strings = list(i.stripped_strings)
             blank['blessing'] = strings[1]
-        if "Mythic Effect" in i.text and '2' not in i.text:
+        if "Mythic Effect" in i.text:
             strings = list(i.stripped_strings)
-            blank['blessing'] = strings[1]
+            if strings[1].lower() in POSSIBLE_BLESSINGS:
+                blank['blessing'] = strings[1]
 
-        if "Ally Boost" in i.text:
-            strings = list(i.stripped_strings)
-            boosts = strings[1].split(',')
-            temp = {}
+        if "Boost" in i.text:
+            boosts = re.findall(r"[a-zA-Z]{2,3}\+\d+", i.text)
+            if 'boost' not in blank:
+                blank['boost'] = {}
             for j in boosts:
                 parts = j.split('+')
-                temp[parts[0].lower()] = int(parts[1])
-            blank['boost'] = temp
+                blank['boost'][parts[0].lower()] = int(parts[1])
+
         if 'Duo Skill' in i.text:
             strings = list(i.stripped_strings)
 
@@ -256,20 +280,6 @@ def scrape_page(page_name):
         growths.append(int(gr))
         blank['growth'][keys[i-1]] = growths[i-1]
 
-    
-    """
-
-    for i in range(0, len(keys)):
-        
-        diff = lvl40[i] - lvl1[i]
-        if diff == 13 or diff == 22 or diff == 33:
-            blank['superbane'].append(keys[i])
-        if diff == 10 or diff == 19 or diff == 30:
-            blank['superboon'].append(keys[i])
-    """
-        
-        
-
     skill_tables = document.find_all(class_="wikitable default unsortable skills-table")
     blank['weapons'] = {}
     wep_table = skill_tables[0].find_all('tr')
@@ -345,8 +355,6 @@ def scrape_page(page_name):
     blank['quotes']['Status'] = []
     blank['quotes']['Map Select'] = []
 
-    # print(quotes)
-
     # Check for 'Movie' quotes. If found, remove them. Only 8 units even have them
     if len(quotes) > 25:
         del (quotes[3])
@@ -391,7 +399,6 @@ def scrape_page(page_name):
 
     q_table = documentquote.find_all(class_="wikitable")
 
-    # print(len(q_table))
     spc = q_table[4].find_all('td')
     spc_clean = []
     for i in range(0, len(spc)):
@@ -403,7 +410,6 @@ def scrape_page(page_name):
     blank['quotes']['Special'].append(spc_clean[7])
 
     spc = q_table[8].find_all('td')
-    # print(spc)
     spc_clean = []
     for i in range(0, len(spc)):
         if i == ((len(spc_clean)) * 3 + 1):
@@ -453,9 +459,11 @@ def scrape_page(page_name):
     blank['chibi'] = maps.entrymap[origin]['chibi']
     blank['RANDOM_POOL'].append(maps.entrymap[origin]['pool'])
 
-    blank['short_name'] = maindis + ogname
-
-    blank['SEARCH_NAME'] = maindis + ogname
+    # if we don't have a title yet but this isn't a base unit, use the first given alt name.
+    if provided_alts and not maindis:
+        maindis = provided_alts[0]
+    blank['short_name'] = f'{maindis} {ogname}'
+    blank['SEARCH_NAME'] = f'{maindis} {ogname}'
 
     wepid = maps.wepmap[blank['color'] + ' ' + blank['weapon']]
 
@@ -487,7 +495,6 @@ def scrape_page(page_name):
 
     with open('./update.json',  'w', encoding='utf8',) as fp:
         json.dump(obj, fp, indent=2)
-    # print(blank)
     return blank
 
 
@@ -510,8 +517,3 @@ def bold_names(input_string):
     else:
         output_string = input_string
     return output_string
-
-
-#print(scrape_page('/wiki/Lucina:_Future_Witness'))
-# print(scrape_page('/wiki/Camilla:_Bewitching_Beauty'))
-# print(scrape_page('/wiki/Corrin:_Nightfall_Ninja_Act'))

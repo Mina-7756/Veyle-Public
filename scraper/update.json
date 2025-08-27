@@ -1,689 +1,682 @@
 {
-  "lilina6": {
-    "name": "Lilina",
-    "title": "Brilliant Flame",
-    "description": "Princess of House Ostia, a leader of the Lycian League. She fought through an ocean of chaos while being swept up in the currents of destiny. Appears in Fire Emblem: The Binding Blade.",
-    "origin": "The Binding Blade",
-    "artist": "HACCAN",
-    "move": "Infantry",
-    "weapon": "Tome",
+  "leif4": {
+    "name": "Leif",
+    "title": "Sworn to Country",
+    "description": "Son of Quan, prince of Leonster. He musters warriors to defeat the empire alongside Finn, to whom he owes his life. Appears in Fire Emblem: Thracia 776 / Genealogy of the Holy War.",
+    "origin": "Genealogy of the Holy War + Thracia 776",
+    "artist": "Wada Sachiko (\u30ef\u30c0\u30b5\u30c1\u30b3)",
+    "move": "Cavalry",
+    "weapon": "Bow",
     "color": "Green",
     "duel": false,
-    "id": "1166",
-    "type": "rearmed",
-    "version": "8.11",
+    "id": "1264",
+    "type": "attuned",
+    "version": "9.7",
     "duo": false,
     "harmonized": false,
     "emblem": false,
     "base": {
       "hp": 18,
       "atk": 9,
-      "spd": 9,
-      "def": 4,
-      "res": 13
+      "spd": 3,
+      "def": 12,
+      "res": 8
     },
     "growth": {
       "hp": 50,
       "atk": 90,
-      "spd": 60,
-      "def": 30,
-      "res": 80
+      "spd": 30,
+      "def": 80,
+      "res": 60
     },
     "superboon": [
       "atk"
     ],
     "superbane": [
       "hp",
-      "def"
+      "spd"
     ],
     "weapons": {
-      "Wind": "1",
-      "Elwind": "2",
-      "Rexcalibur": "3",
-      "Arcane Truthfire": "5"
+      "Iron Bow": "1",
+      "Steel Bow": "2",
+      "Silver Bow": "3",
+      "Bow of Loyalty": "5"
     },
     "assist": {},
     "special": {
-      "Rising Flame": "3",
-      "Blazing Flame": "4",
-      "Gift for Magic": "5"
+      "Night Sky": "3",
+      "Astra": "4",
+      "The True Nj\u00f6run": "5"
     },
     "passive": {
       "A": {
-        "Warding Blow 1": "2",
-        "Mirror Strike 1": "3",
-        "Mirror Strike 2": "4",
-        "Sly Mirror": "5"
+        "Armored Blow 1": "2",
+        "Sturdy Blow 1": "3",
+        "Sturdy Blow 2": "4",
+        "Sturdy Flare": "5"
       },
       "B": {
-        "Poison Strike 1": "2",
-        "Poison Strike 2": "3",
-        "Poison Strike 3": "4",
-        "Occultist's Strike": "5"
+        "Seal Def 1": "2",
+        "Seal Def 2": "3",
+        "Seal Def 3": "4",
+        "Arc-Fort Breath": "5"
       },
       "C": {
-        "Res Ploy 1": "2",
-        "Res Ploy 2": "3",
-        "Res Ploy 3": "4",
-        "Atk/Res Ploy 3": "5"
+        "Shadow Shift 1": "2",
+        "Shadow Shift 2": "3",
+        "Shadow Shift 3": "4",
+        "Shadow Shift 4": "5"
+      },
+      "X": {
+        "Sly Echo": "5"
+      }
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/fc/Leif_Sworn_to_Country_Face.webp/revision/latest?cb=20250718045753",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/5d/Leif_Sworn_to_Country_BtlFace_D.webp/revision/latest?cb=20250718045748",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/71/Leif_Sworn_to_Country_BtlFace_C.webp/revision/latest?cb=20250718045743",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Leif_Sworn_to_Country_BtlFace.webp/revision/latest?cb=20250718045728"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Sworn to Country",
+      "Leif: Sworn to Country",
+      "Attuned Leif",
+      "leif4"
+    ],
+    "HARD_ALT_NAME": [
+      "Sworn to Country",
+      "Leif: Sworn to Country",
+      "Attuned Leif",
+      "leif4"
+    ],
+    "gender": "M",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u97ff\u5fc3\u30ea\u30fc\u30d5",
+    "voice": "Nicolas Roye",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "jugdral"
+    ],
+    "chibi": "fe4",
+    "quotes": {
+      "Castle Hall": [
+        "If the people are being mistreated, I wish to aid them. We should set off as soon as preparations are complete.",
+        "Unification of the Thracian peninsula was my father's life-long dream. It is my wish to carry on his will.",
+        "If I need to become the symbol of northern Thracia's liberation, then I will do nothing less.",
+        "Finn informed me Prince Shannan is a swordsman of impeccable skill and a great man, beloved by the people.",
+        "When I was a child, Ulster and Queen \u00c1ine's love kept me alive. I will not forget the debt I owe them!"
+      ],
+      "Visit": [
+        "I wish to free those suffering under the empire's oppression. Now I have [F]'s aid."
+      ],
+      "Level": [
+        "I shall inherit our fathers' will, unify Thracia, and bring light to the world once more!",
+        "Until we reclaim northern Thracia, with its vast blue skies and lush green lands!",
+        "I need to be stronger. I am nothing like Lord Seliph of Chalphy, or Prince Shannan of Isaach..."
+      ],
+      "Summon": [
+        "I am Leif, of northern Thracia's liberation army. I will fight to live up to my father, hailed a knight of Nj\u00f6run."
+      ],
+      "Learn Skill": [
+        "I have received aid from many. I hope to repay those debts someday."
+      ],
+      "Confession": [
+        "My parents were slain in a battle long ago, and my homeland, Leonster, was occupied by the imperial army...\nMy father's knight, Finn, saved me... Protected by people across the land, I waited for my homeland's liberation.\nMy late father wished to save the people and reclaim peace for the Thracian peninsula.\nI am grateful to Finn, who protected and raised me as a child despite the empire's harsh pursuit.\nFinn never let me go hungry, even if it meant he did not eat. I can scarce imagine how difficult it was.\nI want to live up to all he and those in the liberation army did... To defeat the empire and restore Leonster.\nA dream I share with Finn. I will learn all I can here, and I will grow... I shall make that dream a reality!"
+      ],
+      "Special": [
+        "For Leonster!",
+        "This is justice!",
+        "I will never run!",
+        "Unforgivable!"
+      ],
+      "Status": [
+        "Hm.",
+        "These clothes bear the weight of responsibility.",
+        "Hey! Keep that up and you'll have to answer to Finn.",
+        "Restoring Leonster is our dream. The two of us have spoken of it often.",
+        "I will not run any longer. It's my duty to protect northern Thracia.",
+        "As long as I live, I will never forget the night Leonster fell.",
+        "Since then, it seems Finn has forgotten how to cry. And how to laugh...",
+        "No matter how hard the battle, I know that I will make it with you at my side."
+      ],
+      "Map Select": [
+        "Ready.",
+        "Where to?",
+        "Time to move!"
+      ],
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Attuned Leif",
+    "SEARCH_NAME": "Attuned Leif",
+    "DISPLAY_NAME": "<:Green_Bow:1124845936426897428>Attuned Leif",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [
+      "leif",
+      "leif2",
+      "leif3"
+    ],
+    "prf": {
+      "": "bowofloyalty",
+      "eff": "bowofloyalty",
+      "atk": "bowofloyalty",
+      "spd": "bowofloyalty",
+      "def": "bowofloyalty",
+      "res": "bowofloyalty"
+    }
+  },
+  "machyua": {
+    "name": "Machyua",
+    "title": "Blade of Gales",
+    "description": "A member of the Magi, a group who work toward freeing Munster. A native child of Munster, she has strong animosity toward the empire. Appears in Fire Emblem: Thracia 776.",
+    "origin": "Thracia 776",
+    "artist": "Kasahara",
+    "move": "Infantry",
+    "weapon": "Sword",
+    "color": "Red",
+    "duel": false,
+    "id": "1265",
+    "type": "rearmed",
+    "version": "9.7",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 18,
+      "atk": 11,
+      "spd": 9,
+      "def": 10,
+      "res": 9
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 75,
+      "spd": 90,
+      "def": 60,
+      "res": 50
+    },
+    "superboon": [
+      "spd"
+    ],
+    "superbane": [
+      "hp",
+      "atk",
+      "res"
+    ],
+    "weapons": {
+      "Iron Sword": "1",
+      "Steel Sword": "2",
+      "Silver Sword": "3",
+      "Arcane Renegade": "5"
+    },
+    "assist": {},
+    "special": {
+      "Night Sky": "3",
+      "Glimmer": "4",
+      "Gust": "5"
+    },
+    "passive": {
+      "A": {
+        "Distant Counter": "4",
+        "D Bonus Doubler": "5"
+      },
+      "B": {
+        "Hot-Blooded": "5"
+      },
+      "C": {
+        "Atk/Spd Oath 1": "2",
+        "Atk/Spd Oath 2": "3",
+        "Atk/Spd Oath 3": "4",
+        "Atk/Spd Faith": "5"
       },
       "X": {}
     },
     "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e2/Lilina_Brilliant_Flame_Face.webp/revision/latest?cb=20241115043712",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e7/Lilina_Brilliant_Flame_BtlFace_D.webp/revision/latest?cb=20241115043707",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a8/Lilina_Brilliant_Flame_BtlFace_C.webp/revision/latest?cb=20241115043702",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f4/Lilina_Brilliant_Flame_BtlFace.webp/revision/latest?cb=20241115043647"
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/45/Machyua_Blade_of_Gales_Face.webp/revision/latest?cb=20250718045938",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/fb/Machyua_Blade_of_Gales_BtlFace_D.webp/revision/latest?cb=20250718045933",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ae/Machyua_Blade_of_Gales_BtlFace_C.webp/revision/latest?cb=20250718045929",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/13/Machyua_Blade_of_Gales_BtlFace.webp/revision/latest?cb=20250718045913"
     },
     "resplendent_images": false,
     "ALT_NAME": [
-      "Brilliant Flame",
-      "Lilina: Brilliant Flame",
-      "Rearmed Lilina",
-      "Rearm Lilina",
-      "Arm Lilina",
-      "lilina6"
+      "Blade of Gales",
+      "Machyua: Blade of Gales",
+      "Rearmed Machyua",
+      "Rearm Machyua",
+      "Arm Machyua",
+      "machyua"
     ],
     "HARD_ALT_NAME": [
-      "Brilliant Flame",
-      "Lilina: Brilliant Flame",
-      "Rearmed Lilina",
-      "Rearm Lilina",
-      "Arm Lilina",
-      "lilina6"
+      "Blade of Gales",
+      "Machyua: Blade of Gales",
+      "Rearmed Machyua",
+      "Rearm Machyua",
+      "Arm Machyua",
+      "machyua"
     ],
     "gender": "F",
     "rarity": 5,
     "pool": "focus",
-    "internal_id": "PID_\u9b54\u5668\u30ea\u30ea\u30fc\u30ca",
-    "voice": "Julie Kliewer",
+    "internal_id": "PID_\u9b54\u5668\u30de\u30c1\u30e5\u30a2",
+    "voice": "Frankie Kevich",
     "resplendent": false,
     "resplendent_voice": false,
     "RANDOM_POOL": [
-      "elibe"
+      "jugdral"
     ],
-    "chibi": "fe6",
+    "chibi": "fe5",
     "quotes": {
       "Castle Hall": [
-        "As the daughter of Hector, I refuse to run from battle.",
-        "It is said that although he was small of frame, the hero Roland wielded Durandal with ease, despite its size.",
-        "Princess Guinivere... She is wise and so noble. Anything I can do to aid her strength, I will.",
-        "Both Bors and Cecilia feel that we all grow as our station warrants and by meeting the challenges ahead of us.",
-        "When we finally reunited, Roy gave me this magic tome. It is...precious to me."
+        "Raydrik colluded with the Grannvale Empire while he was general of Connacht... Despicable!",
+        "Loptr's army is so cruel. It only takes one person to stand against them for them to burn everyone alive.",
+        "I am confident in my strength. You don't need to worry about me.",
+        "Time to get some training runs in. Would you like to join me?",
+        "I will never forgive the Grannvale Empire for kidnapping children to offer as Loptr sacrifices."
       ],
       "Visit": [
-        "Please, keep watching over [F]."
+        "Friendships can last forever, you know? I come to offer just that, from as far as [F]'s."
       ],
       "Level": [
-        "Father... Please, watch over me.",
-        "I am the daughter of a warrior. I will not falter in battle.",
-        "I won't be able to protect everyone unless I fight. Still...have I truly readied myself for what that means?"
+        "We will never stop fighting! Not until Munster is at peace.",
+        "Do not worry. I am with you.",
+        "Thank you, but you don't need to worry about me. I'll be fine."
       ],
       "Summon": [
-        "My name is Lilina. With my magic, I hope to help as many as I can."
+        "I am Machyua, a member of the Magi. I believe I can be of use to you. Let's go!"
       ],
       "Learn Skill": [
-        "I hope to learn more about you\u2014not your past or the status you were born into, but about who you are now."
+        "Are you sure? Thank you... Really."
       ],
       "Confession": [
-        "In the humans' battle against dragons, powerful legendary weapons have been passed down through the ages.\nOstia's first leader, and my ancestor, Roland, inherited the mighty blade Durandal, the sword of sacred fire.\nAfter the Scouring, Roland returned to his homeland, Ostia, and thrust his blade toward the sky in victory.\nIt is said that in that moment, the land that had been decimated by war was not just saved, but healed.\nI believe the power of these weapons can bring about both destruction and prosperity.\nWith my anima magic and your guidance, I hope to aid as many people as I can. Just as Roland did."
+        "I will never forgive the empire for what they've done. Countless children sent to Belhalla...\nNow that Munster is influenced by the Loptr Church, you never see children there... It is horrifying...\nOf course, the Magi resist them, along with other brave citizens, but the empire overwhelms us every time.\nMunster\u2014 No. The children should no longer be sacrificed! I beg you, [S]... Please...\nLend us your aid. You don't have to do it right now, but the sooner the better. The Magi are waiting."
       ],
       "Special": [
-        "Using this power...",
         "I am with you!",
-        "For your sake...",
-        "Raging inferno!"
+        "Munster will prosper!",
+        "Never give up!",
+        "You won't stop me!"
       ],
       "Status": [
-        "Oh!",
-        "With this new tome, I can use my skills to greater advantage in battle!",
-        "Ah! Come on now, Roy... Oh, it's you?",
-        "Should I be wearing such an impressive outfit? Yes! I will endeavor to become equally impressive.",
-        "I've been supplementing my studies by learning from the mages in the Order of Heroes.",
-        "I wonder what my father would say if he could see how my power has grown.",
-        "I won't be pushed aside by some other girl!",
-        "I promise to be by your side, now and on into the future."
+        "*sigh*",
+        "I am Machyua, a member of the Magi.",
+        "*gasp* You got me by surprise. *sigh* I still have a lot to learn here.",
+        "Lara is quite the picklock. You can rely on her.",
+        "My dream is to see a rebuilt and peaceful Munster. And I won't stop until I achieve it.",
+        "We in the Magi share the same goal. They are my dear comrades.",
+        "Munster will prosper again...",
+        "Do not worry. I am with you."
       ],
       "Map Select": [
-        "You mean this way?",
-        "Oh...",
-        "I'll keep my guard up."
+        "On it.",
+        "Are you ready?",
+        "Let's go!"
       ],
       "Conversation": false,
       "Duo Skill": false,
       "Back Unit Supporting": false,
       "resplendent": {}
     },
-    "short_name": "Rearmed Lilina",
-    "SEARCH_NAME": "Rearmed Lilina",
-    "DISPLAY_NAME": "<:Green_Tome:1124845959873036289>Rearmed Lilina",
-    "RANDOM_IGNORE": true,
-    "alt": false,
-    "reference": [
-      "lilina",
-      "lilina2",
-      "lilina3",
-      "lilina4",
-      "lilina5"
-    ],
-    "prf": {
-      "": "arcanetruthfire",
-      "eff": "arcanetruthfire",
-      "atk": "arcanetruthfire",
-      "spd": "arcanetruthfire",
-      "def": "arcanetruthfire",
-      "res": "arcanetruthfire"
-    }
-  },
-  "zeiss": {
-    "name": "Zeiss",
-    "title": "Ebon Bolt",
-    "description": "A wyvern rider of Bern. The younger brother of Melady, who is ever by Princess Guinivere's side. Appears in Fire Emblem: The Binding Blade.",
-    "origin": "The Binding Blade",
-    "artist": "HAGIYA Kaoru (\u8429\u8c37\u85ab)",
-    "move": "Flying",
-    "weapon": "Lance",
-    "color": "Blue",
-    "duel": false,
-    "id": "1171",
-    "type": false,
-    "version": "8.11",
-    "duo": false,
-    "harmonized": false,
-    "emblem": false,
-    "base": {
-      "hp": 19,
-      "atk": 13,
-      "spd": 6,
-      "def": 11,
-      "res": 6
-    },
-    "growth": {
-      "hp": 55,
-      "atk": 80,
-      "spd": 70,
-      "def": 70,
-      "res": 45
-    },
-    "superboon": [
-      "spd",
-      "def",
-      "res"
-    ],
-    "superbane": [],
-    "weapons": {
-      "Iron Lance": "1",
-      "Steel Lance": "2",
-      "Reversal Lance": "3",
-      "Reversal Lance+": "5"
-    },
-    "assist": {},
-    "special": {
-      "Dragon Gaze": "3",
-      "Dragon Fang": "4"
-    },
-    "passive": {
-      "A": {
-        "Atk/Def Clash 1": "3",
-        "Atk/Def Clash 2": "4",
-        "Atk/Def Clash 3": "5"
-      },
-      "B": {},
-      "C": {
-        "Air Orders 1": "1",
-        "Air Orders 2": "2",
-        "Air Orders 3": "4"
-      },
-      "X": {}
-    },
-    "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/81/Zeiss_Ebon_Bolt_Face.webp/revision/latest?cb=20241115043932",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/75/Zeiss_Ebon_Bolt_BtlFace_D.webp/revision/latest?cb=20241115043927",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bc/Zeiss_Ebon_Bolt_BtlFace_C.webp/revision/latest?cb=20241115043922",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c3/Zeiss_Ebon_Bolt_BtlFace.webp/revision/latest?cb=20241115043907"
-    },
-    "resplendent_images": false,
-    "ALT_NAME": [
-      "Ebon Bolt",
-      "Zeiss: Ebon Bolt",
-      "Base Zeiss",
-      "Normal Zeiss",
-      "Regular Zeiss",
-      "zeiss"
-    ],
-    "HARD_ALT_NAME": [
-      "Ebon Bolt",
-      "Zeiss: Ebon Bolt",
-      "Base Zeiss",
-      "Normal Zeiss",
-      "Regular Zeiss",
-      "zeiss"
-    ],
-    "gender": "M",
-    "rarity": 3,
-    "pool": "grail",
-    "internal_id": "PID_\u30c4\u30a1\u30a4\u30b9",
-    "voice": "Cory Yee",
-    "resplendent": false,
-    "resplendent_voice": false,
-    "RANDOM_POOL": [
-      "elibe"
-    ],
-    "chibi": "fe6",
-    "quotes": {
-      "Castle Hall": [
-        "So Galle was telling the truth... I am still not completely convinced, but... I do believe Melady.",
-        "I've decided to see Lady Guinivere's will through to the end, even if it means fighting against my country.",
-        "Elen hails from the same town I do, so I feel a certain responsibility to protect her.",
-        "Are you...going to eat now? Do you mind if I join you, [S]?",
-        "I am a wyvern rider of Bern. And after I aid Princess Guinivere, I will return one day with my head held high!"
-      ],
-      "Visit": [
-        "I come bearing supplies from [F]'s castle."
-      ],
-      "Level": [
-        "Zeiss, abandon your doubts... You must be stronger and crush those who stand in your path!",
-        "With pride, for the wyvern riders of Bern!",
-        "I charged ahead using purely my momentum, without even thinking... There is still so much for me to learn."
-      ],
-      "Summon": [
-        "I am Zeiss, a wyvern rider of Bern. I am on the run since being accused of treason, but...I have faith in this path."
-      ],
-      "Learn Skill": [
-        "My sister has always been the one to protect me... I must get stronger so that I can protect her for once."
-      ],
-      "Confession": [
-        "Not long before I came here, I was fighting against someone I called a brother... Galle, another wyvern rider.\nHis skill was equal to that of the three Wyvern Generals of Bern. I looked up to him, aspired to be like him...\nMy sister was also quite fond of him. I... I never thought we would fight against one another...\nI know... \"One must carve their own path.\" Even though I did abandon my homeland, I have no regrets.\nI will keep moving forward on this path. And one day, I wish to be as strong as Galle!"
-      ],
-      "Special": [
-        "I must be stronger!",
-        "You disgraceful...",
-        "Have you no pride?!",
-        "I regret nothing."
-      ],
-      "Status": [
-        "Ah...",
-        "I am Zeiss, a wyvern knight of Bern.",
-        "*startle* Oh, it's you. I was worried Sin was targeting me with his bow again.",
-        "I did abandon my homeland of Bern, but...I have no regrets.",
-        "I need to ascertain for myself how Lady Guinivere's convictions can be worthy of my sister's unbridled faith.",
-        "Galle was like my true brother, someone I looked up to and aspired to become.",
-        "I will get stronger for my sister. I want to be the one to protect her for once.",
-        "I want to stay by your side and protect you until the end. Would that...be all right with you?"
-      ],
-      "Map Select": [
-        "Good idea.",
-        "Oh?",
-        "I trust you."
-      ],
-      "Conversation": false,
-      "Duo Skill": false,
-      "Back Unit Supporting": false,
-      "resplendent": {}
-    },
-    "short_name": "Zeiss",
-    "SEARCH_NAME": "Zeiss",
-    "DISPLAY_NAME": "<:Blue_Lance:1124845569496584302>Zeiss",
+    "short_name": "Rearmed Machyua",
+    "SEARCH_NAME": "Rearmed Machyua",
+    "DISPLAY_NAME": "<:Red_Sword:1124846201070698536>Rearmed Machyua",
     "RANDOM_IGNORE": true,
     "alt": false,
     "reference": [],
     "prf": {
-      "": "reversallance",
-      "eff": "reversallance",
-      "atk": "reversallance",
-      "spd": "reversallance",
-      "def": "reversallance",
-      "res": "reversallance"
+      "": "arcanerenegade",
+      "eff": "arcanerenegade",
+      "atk": "arcanerenegade",
+      "spd": "arcanerenegade",
+      "def": "arcanerenegade",
+      "res": "arcanerenegade"
     }
   },
-  "bors": {
-    "name": "Bors",
-    "title": "Ostia's Bastion",
-    "description": "A heavily armored knight dispatched to escort Lilina. On her request, he agreed to stay with Roy and loyally fight beside him. Appears in Fire Emblem: The Binding Blade.",
-    "origin": "The Binding Blade",
-    "artist": "Soeda Ippei (\u6dfb\u7530\u4e00\u5e73)",
-    "move": "Armored",
-    "weapon": "Lance",
-    "color": "Blue",
-    "duel": false,
-    "id": "1169",
-    "type": false,
-    "version": "8.11",
-    "duo": false,
-    "harmonized": false,
-    "emblem": false,
-    "base": {
-      "hp": 21,
-      "atk": 17,
-      "spd": 8,
-      "def": 9,
-      "res": 6
-    },
-    "growth": {
-      "hp": 70,
-      "atk": 70,
-      "spd": 60,
-      "def": 90,
-      "res": 45
-    },
-    "superboon": [
-      "hp",
-      "atk",
-      "def",
-      "res"
-    ],
-    "superbane": [],
-    "weapons": {
-      "Iron Lance": "1",
-      "Steel Lance": "2",
-      "Doubler Lance": "3",
-      "Doubler Lance+": "5"
-    },
-    "assist": {},
-    "special": {
-      "Glowing Ember": "3",
-      "Ignis": "4"
-    },
-    "passive": {
-      "A": {
-        "Atk/Def Form 1": "1",
-        "Atk/Def Form 2": "2",
-        "Atk/Def Form 3": "4"
-      },
-      "B": {
-        "Vengeful Fighter 1": "3",
-        "Vengeful Fighter 2": "4",
-        "Vengeful Fighter 3": "5"
-      },
-      "C": {},
-      "X": {}
-    },
-    "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3d/Bors_Ostias_Bastion_Face.webp/revision/latest?cb=20241115043822",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4f/Bors_Ostias_Bastion_BtlFace_D.webp/revision/latest?cb=20241115043817",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7d/Bors_Ostias_Bastion_BtlFace_C.webp/revision/latest?cb=20241115043812",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/62/Bors_Ostias_Bastion_BtlFace.webp/revision/latest?cb=20241115043757"
-    },
-    "resplendent_images": false,
-    "ALT_NAME": [
-      "Ostia's Bastion",
-      "Bors: Ostia's Bastion",
-      "Base Bors",
-      "Normal Bors",
-      "Regular Bors",
-      "bors"
-    ],
-    "HARD_ALT_NAME": [
-      "Ostia's Bastion",
-      "Bors: Ostia's Bastion",
-      "Base Bors",
-      "Normal Bors",
-      "Regular Bors",
-      "bors"
-    ],
-    "gender": "M",
-    "rarity": 3,
-    "pool": "global",
-    "internal_id": "PID_\u30dc\u30fc\u30eb\u30b9",
-    "voice": "Jalen K. Cassell",
-    "resplendent": false,
-    "resplendent_voice": false,
-    "RANDOM_POOL": [
-      "elibe"
-    ],
-    "chibi": "fe6",
-    "quotes": {
-      "Castle Hall": [
-        "I want my sister to think of her own happiness rather than dwelling on thoughts of conflict and war.",
-        "People grow as their station requires, but this does not change the essence of who they are.",
-        "I am not impressed by arenas. As a knight, I cannot condone making battle into entertainment for profit.",
-        "Remaining ever wary is part of a knight's duty. Do not let my vigilance concern you.",
-        "I have known Barthe since I took my knightly vows. If one of us is showing off, the other will see through it."
-      ],
-      "Visit": [
-        "I was asked to deliver this with the message \"Wishing you all the best\" from [F]."
-      ],
-      "Level": [
-        "The armored knights of Ostia use their armor as a shield to protect those precious to them.",
-        "Battles should be carried out with purpose. There is no such thing as a battle for the sake of it.",
-        "How is Gwendolyn? Is she eating well? Has she been injured? Does her armor weigh heavy upon her?"
-      ],
-      "Summon": [
-        "I am Bors, an armored knight of Ostia. I will protect you as ordered by the lady Lilina."
-      ],
-      "Learn Skill": [
-        "I am thankful for this."
-      ],
-      "Confession": [
-        "I was ordered to protect Lady Lilina, the marquess's daughter, and ensure her safe return to Ostia.\nAt Lilina's insistence, I accompanied Lord Roy, who stood at the head of the Lycian League's army.\nLady Lilina is akin to Lord Hector in her strength of will. They both have an innate desire to protect everyone...\nBecause of this, I am proud to be an armored knight of Ostia, sworn to protect my lady and her people.\nI shall be a shield to deflect hardship for the sake of the world my master, she who leads Ostia, wishes to forge."
-      ],
-      "Special": [
-        "Be the strongest shield!",
-        "In Lord Hector's memory!",
-        "Advancing!",
-        "I will clear the way!"
-      ],
-      "Status": [
-        "Ah, haha!",
-        "I am Bors, a knight of Ostia",
-        "Oh!? That was you then? I was afraid it might be my sister stopping by.",
-        "I am a knight who has chosen to give his loyalty to Lady Lilina.",
-        "Hm... I am pleased to see how Lord Roy has grown from all his experience.",
-        "We lost our Lord Hector. The responsibility for that loss is one we must bear together.",
-        "Have you seen Gwendolyn? No, I am not trying to find her...not exactly.",
-        "I swear to stand by your side and to protect you."
-      ],
-      "Map Select": [
-        "Yes.",
-        "Your orders?",
-        "I will go!"
-      ],
-      "Conversation": false,
-      "Duo Skill": false,
-      "Back Unit Supporting": false,
-      "resplendent": {}
-    },
-    "short_name": "Bors",
-    "SEARCH_NAME": "Bors",
-    "DISPLAY_NAME": "<:Blue_Lance:1124845569496584302>Bors",
-    "RANDOM_IGNORE": true,
-    "alt": false,
-    "reference": [],
-    "prf": {
-      "": "doublerlance",
-      "eff": "doublerlance",
-      "atk": "doublerlance",
-      "spd": "doublerlance",
-      "def": "doublerlance",
-      "res": "doublerlance"
-    }
-  },
-  "elffin": {
-    "name": "Elffin",
-    "title": "Truth Beholden",
-    "description": "A supporter of the resistance fighters in the west, he lives as a mysterious bard. But his true identity is that of Prince Myrddin of Etruria. Appears in Fire Emblem: The Binding Blade.",
-    "origin": "The Binding Blade",
-    "artist": "PavilionUshima (\u30d1\u30d3\u30ea\u30aa\u30f3\u53f3\u5cf6)",
+  "linoan": {
+    "name": "Linoan",
+    "title": "Lady of Tarrah",
+    "description": "A noblewoman who inherits her father's last wishes and leads the free city of Tarrah. She is promised in marriage to Arion, prince of Thracia. Appears in Fire Emblem: Thracia 776.",
+    "origin": "Thracia 776",
+    "artist": "Yoshiro Ambe (\u3042\u3093\u3079\u3088\u3057\u308d\u3046)",
     "move": "Infantry",
-    "weapon": "Tome",
+    "weapon": "Staff",
     "color": "Colorless",
     "duel": false,
-    "id": "1168",
+    "id": "1266",
     "type": false,
-    "version": "8.11",
+    "version": "9.7",
     "duo": false,
     "harmonized": false,
     "emblem": false,
     "base": {
-      "hp": 15,
-      "atk": 3,
-      "spd": 14,
-      "def": 6,
-      "res": 7
+      "hp": 17,
+      "atk": 11,
+      "spd": 11,
+      "def": 5,
+      "res": 9
     },
     "growth": {
       "hp": 50,
-      "atk": 40,
-      "spd": 75,
-      "def": 50,
-      "res": 90
+      "atk": 75,
+      "spd": 80,
+      "def": 35,
+      "res": 70
     },
     "superboon": [
       "res"
     ],
     "superbane": [
       "hp",
-      "spd",
-      "def"
+      "atk"
     ],
     "weapons": {
-      "Stone": "1",
-      "Elstone": "2",
-      "Atlas": "3",
-      "Light of Etruria": "5"
+      "Assault": "1",
+      "In the Fold": "3",
+      "In The Fold+": "5"
     },
     "assist": {
-      "Play": "3"
+      "Heal": "1",
+      "Mend": "2",
+      "Recover": "3",
+      "Recover+": "5"
     },
-    "special": {},
+    "special": {
+      "Imbue": "2",
+      "Swift-Winds Balm": "3",
+      "Deluge Balm": "4"
+    },
     "passive": {
-      "A": {},
-      "B": {
-        "Atk Cantrip 1": "2",
-        "Atk Cantrip 2": "3",
-        "Atk Cantrip 3": "4",
-        "A/R Cantrip 3": "5"
+      "A": {
+        "Atk/Res Form 1": "3",
+        "Atk/Res Form 2": "4",
+        "Atk/Res Form 3": "5"
       },
+      "B": {},
       "C": {
-        "Inf. Null Follow 1": "2",
-        "Inf. Null Follow 2": "3",
-        "Inf. Null Follow 3": "4",
-        "Inf. Null Follow 4": "5"
+        "Spur Spd 1": "1",
+        "Drive Spd 1": "2",
+        "Drive Spd 2": "4"
       },
       "X": {}
     },
     "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f2/Elffin_Truth_Beholden_Face.webp/revision/latest?cb=20241115043747",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d4/Elffin_Truth_Beholden_BtlFace_D.webp/revision/latest?cb=20241115043742",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2d/Elffin_Truth_Beholden_BtlFace_C.webp/revision/latest?cb=20241115043737",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/84/Elffin_Truth_Beholden_BtlFace.webp/revision/latest?cb=20241115043722"
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/56/Linoan_Lady_of_Tarrah_Face.webp/revision/latest?cb=20250718045828",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/fd/Linoan_Lady_of_Tarrah_BtlFace_D.webp/revision/latest?cb=20250718045823",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/27/Linoan_Lady_of_Tarrah_BtlFace_C.webp/revision/latest?cb=20250718045818",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/eb/Linoan_Lady_of_Tarrah_BtlFace.webp/revision/latest?cb=20250718045804"
     },
     "resplendent_images": false,
     "ALT_NAME": [
-      "Truth Beholden",
-      "Elffin: Truth Beholden",
-      "Base Elffin",
-      "Normal Elffin",
-      "Regular Elffin",
-      "elffin"
+      "Lady of Tarrah",
+      "Linoan: Lady of Tarrah",
+      "linoan"
     ],
     "HARD_ALT_NAME": [
-      "Truth Beholden",
-      "Elffin: Truth Beholden",
-      "Base Elffin",
-      "Normal Elffin",
-      "Regular Elffin",
-      "elffin"
+      "Lady of Tarrah",
+      "Linoan: Lady of Tarrah",
+      "linoan"
     ],
-    "gender": "M",
-    "rarity": 5,
-    "pool": "global",
-    "internal_id": "PID_\u30a8\u30eb\u30d5\u30a3\u30f3",
-    "voice": "Kayleigh McKee",
+    "gender": "F",
+    "rarity": 4,
+    "pool": "",
+    "internal_id": "PID_\u30ea\u30ce\u30a2\u30f3",
+    "voice": "Rachel Kimsey",
     "resplendent": false,
     "resplendent_voice": false,
     "RANDOM_POOL": [
-      "elibe"
+      "jugdral"
     ],
-    "chibi": "fe6",
+    "chibi": "fe5",
     "quotes": {
       "Castle Hall": [
-        "Oh... My eyes...",
-        "A blow to the Etrurian government is necessary in order to save those across the Western Isles.",
-        "It is best to take a breath and rest a moment before one pushes too far.",
-        "My eyesight is still hindered at times... It is an aftereffect of the poison...\nPlease, do not concern yourself. I need but a moment to recover.",
-        "Though he is young, Roy understands the people. With him as leader, the future is bright."
+        "I have heard that the noble family of Tarrah is related to Grannvale royalty and are descendants of Saint Heim.",
+        "My father was prepared for what came of protecting Prince Leif. He said it was for the sake of the world...",
+        "Your kindness is unparalleled. If only the world was filled with people like you...",
+        "I heard tales of a free spirit, undisturbed by trifles, a valiant knight of the skies who could not be bested...",
+        "When I see a particular someone, I remember the tales of the crusader D\u00e1inn that were told to me as a child."
       ],
       "Visit": [
-        "I am a traveling bard who mends the hearts of those scarred from battle. Care to listen to a soothing melody?"
+        "I am Linoan. I have been blessed by all [F]has done."
       ],
       "Level": [
-        "When I awoke from the brink of death, I did not recognize the world. Perhaps it always looked this way.",
-        "Shh! We never know where the enemy spies may hide. I am a mere bard...as I have always been.",
-        "I must eliminate my father's fear of losing me. Once that is gone, I will see him again."
+        "My father was proud to accept Lord Leif into Tarrah. I shall turn his pride into courage!",
+        "We made it through, somehow... I am forever grateful to you.",
+        "I shall return to Tarrah one day... No matter what!"
       ],
       "Summon": [
-        "I am Elffin, a bard. It is an honor to make your acquaintance. May I interest you in a song?"
+        "I am Linoan. I stand against the empire for the liberty of Tarrah."
       ],
       "Learn Skill": [
-        "At some point this fighting will end. And when that time comes, what shall I do then?"
+        "You have my thanks, from the bottom of my heart."
       ],
       "Confession": [
-        "I once died in the most literal sense. My horse was shot, and I was thrown off and struck by a poisoned arrow.\nGeneral Douglas reported me fallen and arranged for my escape to the Western Isles. He...saved me.\nI teetered between life and death with a high fever. And at some point, the poison affected my sight as well.\nWhen I finally opened my eyes, I saw the Etrurian aristocrats' countless abuses against those in the west.\nI was ashamed of myself and my country. I regarded my misfortune as punishment for my ignorance.\nAnd so...I joined the resistance, in hopes of eradicating the infection that runs through Etruria.\nMy sincerest hope is to restore some semblance of justice."
+        "Please, allow me to explain my circumstances.\nWhen the empire invaded northern Thracia, Tarrah remained free so long as it followed the empire's orders.\nBut my father, he... The empire killed him for protecting Prince Leif. They took our manor, and my freedom.\nAt times I lost sight of my pursuit. But I cannot lose heart. Tarrah needs me! The empire shall never be forgiven.\nI thought you might understand my perspective, [S].\nLet us both take action so that we can leave this world with no regrets."
       ],
       "Special": [
-        "I will not give up!",
-        "I shall return!",
-        "They will be saved.",
-        "For our people!"
+        "We will be free!",
+        "Saint Heim...",
+        "For a new world!",
+        "I will not succumb."
       ],
       "Status": [
-        "Hmm...",
-        "I will not give up!",
-        "They will be saved.",
-        "I...regret my ignorance... To be so blind to the offenses committed beyond my country's border...",
-        "Roy... When I first met Lord Roy, I felt as though I could entrust him with my life.",
-        "Something you deem simply coincidence may very well be destiny.",
-        "I will never give up. And with Roy, the future is bright.",
-        "Please, simply regard me as another of your retainers."
+        "Mm...",
+        "Gods...please...",
+        "We are grateful.",
+        "I am Linoan. I serve as mayor of Tarrah, a free city.",
+        "I am deeply saddened by my father's death... Though I am proud of what he did.",
+        "The blood of Saint Heim...flows within me?",
+        "I will return to Tarrah one day, and Leif and I will see it as it once was.",
+        "I will stay with you. And one day, we will arrive at Tarrah...together."
       ],
       "Map Select": [
-        "As you say.",
-        "I see...",
-        "Stay on guard."
+        "Very well.",
+        "What should I do?",
+        "I will go."
       ],
       "Conversation": false,
       "Duo Skill": false,
       "Back Unit Supporting": false,
       "resplendent": {}
     },
-    "short_name": "Elffin",
-    "SEARCH_NAME": "Elffin",
-    "DISPLAY_NAME": "<:Colorless_Tome:1124845725960904734>Elffin",
+    "short_name": " Linoan",
+    "SEARCH_NAME": " Linoan",
+    "DISPLAY_NAME": "<:Colorless_Staff:1124845704444137592> Linoan",
     "RANDOM_IGNORE": true,
     "alt": false,
     "reference": [],
     "prf": {
-      "": "lightofetruria",
-      "eff": "lightofetruria",
-      "atk": "lightofetruria",
-      "spd": "lightofetruria",
-      "def": "lightofetruria",
-      "res": "lightofetruria"
+      "": "inthefold",
+      "eff": "inthefold",
+      "atk": "inthefold",
+      "spd": "inthefold",
+      "def": "inthefold",
+      "res": "inthefold"
     }
   },
-  "pjazi": {
-    "name": "\u00dejazi",
-    "title": "Ruthless J\u00f6tun",
-    "description": "The younger sister of the queen of ancient J\u00f6tunheimr. She is fierce and merciless, and will not acknowledge dvergr independence.",
-    "origin": "Heroes",
-    "artist": "Chiko (\u30c1\u30fc\u30b3)",
-    "move": "Armored",
-    "weapon": "Axe",
-    "color": "Green",
+  "homer": {
+    "name": "Homer",
+    "title": "Traveling Bard",
+    "description": "A bard who has traveled throughout Thracia, observing an age of war and chaos. It is said that his saga is beloved by many in the generations that follow him. Appears in Fire Emblem: Thracia 776.",
+    "origin": "Thracia 776",
+    "artist": "ayuko (\u5728\u7531\u5b50)",
+    "move": "Infantry",
+    "weapon": "Tome",
+    "color": "Blue",
     "duel": false,
-    "id": "1167",
-    "type": "rearmed",
-    "version": "8.11",
+    "id": "1267",
+    "type": false,
+    "version": "9.7",
     "duo": false,
     "harmonized": false,
     "emblem": false,
     "base": {
-      "hp": 23,
-      "atk": 11,
+      "hp": 18,
+      "atk": 10,
+      "spd": 8,
+      "def": 6,
+      "res": 11
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 75,
+      "spd": 90,
+      "def": 45,
+      "res": 50
+    },
+    "superboon": [
+      "spd",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "atk",
+      "res"
+    ],
+    "weapons": {
+      "Thunder": "1",
+      "Elthunder": "2",
+      "Bl\u00e1rcrab": "3",
+      "Bl\u00e1rcrab+": "5"
+    },
+    "assist": {
+      "Draw Back": "3"
+    },
+    "special": {},
+    "passive": {
+      "A": {},
+      "B": {
+        "Chill Spd 1": "1",
+        "Chill Spd/Res 1": "2",
+        "Chill Spd/Res 2": "4"
+      },
+      "C": {
+        "Spd/Res Oath 1": "3",
+        "Spd/Res Oath 2": "4",
+        "Spd/Res Oath 3": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b9/Homer_Traveling_Bard_Face.webp/revision/latest?cb=20250718045903",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/58/Homer_Traveling_Bard_BtlFace_D.webp/revision/latest?cb=20250718045858",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f3/Homer_Traveling_Bard_BtlFace_C.webp/revision/latest?cb=20250718045853",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/29/Homer_Traveling_Bard_BtlFace.webp/revision/latest?cb=20250718045838"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Traveling Bard",
+      "Homer: Traveling Bard",
+      "homer"
+    ],
+    "HARD_ALT_NAME": [
+      "Traveling Bard",
+      "Homer: Traveling Bard",
+      "homer"
+    ],
+    "gender": "M",
+    "rarity": 3,
+    "pool": "",
+    "internal_id": "PID_\u30db\u30e1\u30ed\u30b9",
+    "voice": "Aaron Dismuke",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "jugdral"
+    ],
+    "chibi": "fe5",
+    "quotes": {
+      "Castle Hall": [
+        "Aw, thanks for asking, but...I've got plans tonight. Sorry to disappoint.",
+        "How about we rest and forget all our worries?",
+        "All right, all right... So, you really want my help?",
+        "How about a verse? It'll cost you a night of lodging, and perhaps a drink, if you're feeling generous.",
+        "I'm supposed to be on the receiving end of service... Ugh! All right, only for today!"
+      ],
+      "Visit": [
+        "My body isn't the strongest, so don't force me to do any hard labor."
+      ],
+      "Level": [
+        "You can't be serious...",
+        "A simple \"thank you\" is easy to say. But as a bard, how should I express this...",
+        "That's right, I'm a bard. You can call me Homer. A drink and a bed, heh! That's all I really need, if you ask me."
+      ],
+      "Summon": [
+        "I have no intention of staying long. I'll enjoy tonight, and then... We'll see what tomorrow brings."
+      ],
+      "Learn Skill": [
+        "Hey! I'm trying to nap here! Go on, leave me be, [S].\nWhat?! You're so demanding, just like Princess Nanna.\nListen up. I'm not a strong fighter, and I've got no pride for my country or anything like that.\nI'm definitely not a prince on a white horse who's out to save a princess. No... I'd rather sing about it.\nI don't understand fighting for justice. Sometimes it's better to flip the coin and see what's on the other side.\nThis world isn't just made up of valiant heroes and pretty words...\nPeople's passion for their countries is just a dream. But like a drink, it only lasts so long. I can understand that.\nIf I drank from that bottle, as long as I kept my eyes open, any drop left would be pure joy."
+      ],
+      "Confession": [
+        "-"
+      ],
+      "Special": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "Status": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "Map Select": [
+        "",
+        "",
+        ""
+      ],
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": " Homer",
+    "SEARCH_NAME": " Homer",
+    "DISPLAY_NAME": "<:Blue_Tome:1124845593211191297> Homer",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "blarcrab",
+      "eff": "blarcrab",
+      "atk": "blarcrab",
+      "spd": "blarcrab",
+      "def": "blarcrab",
+      "res": "blarcrab"
+    }
+  },
+  "meliai": {
+    "name": "Mel\u00edai",
+    "title": "Warrior Wanderer",
+    "description": "A mysterious warrior who attacks Askr. Though she has lost her memories, she has the power to travel between worlds.",
+    "origin": "Heroes",
+    "artist": "ekao",
+    "move": "Armored",
+    "weapon": "Beast",
+    "color": "Green",
+    "duel": false,
+    "id": "1268",
+    "type": false,
+    "version": "9.7",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 21,
+      "atk": 10,
       "spd": 3,
-      "def": 12,
-      "res": 12
+      "def": 14,
+      "res": 13
     },
     "growth": {
       "hp": 60,
@@ -698,97 +691,60 @@
     ],
     "superbane": [],
     "weapons": {
-      "Iron Axe": "1",
-      "Steel Axe": "2",
-      "Silver Axe": "3",
-      "Arcane Giant Axe": "5"
+      "Whelp (Armored)": "1",
+      "Yearling (Arm.)": "2",
+      "Adult (Armored)": "3",
+      "Wandering Horn": "5"
     },
     "assist": {},
     "special": {
       "Glowing Ember": "3",
-      "Bonfire": "4",
-      "Armored Blaze": "5"
+      "Ignis": "4",
+      "Sturdy Beast": "5"
     },
     "passive": {
       "A": {
-        "Fire Boost 1": "2",
-        "Fire Boost 2": "3",
-        "Fire Boost 3": "4",
-        "Earthfire Boost 3": "5"
+        "Atk/Def Form 1": "2",
+        "Atk/Def Form 2": "3",
+        "Atk/Def Form 3": "4",
+        "Atk/Def Fortune": "5"
       },
       "B": {
-        "Brutal Ferocity": "5"
+        "Slick Fighter 1": "2",
+        "Slick Fighter 2": "3",
+        "Slick Fighter 3": "4",
+        "Slick Fighter 4": "5"
       },
       "C": {
         "A/D Near Save 1": "2",
         "A/D Near Save 2": "3",
         "A/D Near Save 3": "4",
-        "A/D Twin N Save": "5"
+        "A/D Briar N Save": "5"
       },
       "X": {}
     },
     "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/79/Thjazi_Ruthless_Jotun_Face.webp/revision/latest?cb=20241105051448",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/af/Thjazi_Ruthless_Jotun_BtlFace_D.webp/revision/latest?cb=20241105050555",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/cc/Thjazi_Ruthless_Jotun_BtlFace_C.webp/revision/latest?cb=20241105050550",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/97/Thjazi_Ruthless_Jotun_BtlFace.webp/revision/latest?cb=20241105050535"
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f3/Meliai_Warrior_Wanderer_Face.webp/revision/latest?cb=20250707151429",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/1e/Meliai_Warrior_Wanderer_BtlFace_D.webp/revision/latest?cb=20250707151424",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b2/Meliai_Warrior_Wanderer_BtlFace_C.webp/revision/latest?cb=20250707151419",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b5/Meliai_Warrior_Wanderer_BtlFace.webp/revision/latest?cb=20250707151404"
     },
     "resplendent_images": false,
     "ALT_NAME": [
-      "Ruthless J\u00f6tun",
-      "\u00dejazi: Ruthless J\u00f6tun",
-      "Base \u00dejazi",
-      "Normal \u00dejazi",
-      "Regular \u00dejazi",
-      "Rearmed \u00dejazi",
-      "Rearm \u00dejazi",
-      "Arm \u00dejazi",
-      "Ruthless Jotun",
-      "Base thjazi",
-      "Normal thjazi",
-      "Regular thjazi",
-      "Rearmed thjazi",
-      "Rearm thjazi",
-      "Arm thjazi",
-      "thjazi",
-      "Base pjazi",
-      "Normal pjazi",
-      "Regular pjazi",
-      "Rearmed pjazi",
-      "Rearm pjazi",
-      "Arm pjazi",
-      "pjazi"
+      "Warrior Wanderer",
+      "Mel\u00edai: Warrior Wanderer",
+      "meliai"
     ],
     "HARD_ALT_NAME": [
-      "Ruthless J\u00f6tun",
-      "\u00dejazi: Ruthless J\u00f6tun",
-      "Base \u00dejazi",
-      "Normal \u00dejazi",
-      "Regular \u00dejazi",
-      "Rearmed \u00dejazi",
-      "Rearm \u00dejazi",
-      "Arm \u00dejazi",
-      "Ruthless Jotun",
-      "Base thjazi",
-      "Normal thjazi",
-      "Regular thjazi",
-      "Rearmed thjazi",
-      "Rearm thjazi",
-      "Arm thjazi",
-      "thjazi",
-      "Base pjazi",
-      "Normal pjazi",
-      "Regular pjazi",
-      "Rearmed pjazi",
-      "Rearm pjazi",
-      "Arm pjazi",
-      "pjazi"
+      "Warrior Wanderer",
+      "Mel\u00edai: Warrior Wanderer",
+      "meliai"
     ],
     "gender": "F",
     "rarity": 5,
-    "pool": "focus",
-    "internal_id": "PID_\u9b54\u5668\u30b7\u30a2\u30c1\u5473\u65b9",
-    "voice": "Stephanie Kerbis",
+    "pool": "",
+    "internal_id": "PID_\u30e1\u30ea\u30a2\u30a8\u5473\u65b9",
+    "voice": "Lily Emil Lammers",
     "resplendent": false,
     "resplendent_voice": false,
     "RANDOM_POOL": [
@@ -797,228 +753,224 @@
     "chibi": "heroes",
     "quotes": {
       "Castle Hall": [
-        "Dvergr independence? Hah! I will put them in their place and take my rightful one on the throne.",
-        "J\u00f6tunheimr is a country of strong warriors with no use for weaklings.",
-        "Hm? Oh, you... You are so small I didn't notice you. Next time, chirp louder if you wish to draw attention.",
-        "Hey, you! Hold out your hand... Hah! Just as I thought. It only takes one arm to lift such a puny being.",
-        "Aha! Worthy opponents...show yourselves. Hm... Who should I crush first?!"
+        "Askr... Father... Huh? What do you think you're lookin' at?!",
+        "I have always drifted from place to place. I've lost count of how many worlds I passed through.",
+        "Ash said our role here is to devote ourselves to you and your kind. So, tell me. How should I do that?",
+        "If I've got time to stare off into space, I've got time to train. Hey, be my opponent, will ya?",
+        "It's like I can feel Askr's presence in everyone I see here."
       ],
       "Visit": [
-        "Point me to the strongest one here so I can crush them to bits! You can thank [F]."
+        "I was told to come greet you by [F]. How'd I do?"
       ],
       "Level": [
-        "Hahahah! Did you catch sight of that?! That...is true strength!",
-        "Those who dare oppose me, I will rip to pieces, limb by limb.",
-        "I won't lose!"
+        "I have the power now! And no matter what, I will meet Father!",
+        "What, that? Humph. That's nothin'! I can get that much done before sunup.",
+        "Damn! I can't meet Father like this..."
       ],
       "Summon": [
-        "I am \u00dejazi, a proud j\u00f6tun warrior. Bow before me!"
+        "The name's Mel\u00edai. Oh...you mean my true name? Only my father needs to use that."
       ],
       "Learn Skill": [
-        "I see you have an eye for true strength."
+        "Th-thank you. I'll repay you for this."
       ],
       "Confession": [
-        "You... What are you\u2014 Refrain from prancing around my feet, unless your wish is to be crushed!\nWhy must I listen to an ant like you, squeaking and chirping in my ear?\nStrength is the true equalizer. Should you defeat me in combat, I will accept your orders. Until then...\nI refuse to partake in this contract. You have wasted what little power you have in summoning me.\nI will flick these chains off with my pinkie. Then I shall brandish my blade. Say goodbye to your head!"
+        "Of all the places I've been, this Askr's pretty high up there.\nYou're probably wondering about the other Askrs, huh?\nMost of them are peaceful, and the people are friendly. But that's why I never quite fit in.\nI'm sure my father protected them with his love. And that's how they became the way they are.\nHumph. When I think of it like that, I get it. Now I wish I'd paid them the respect they're due.\nThis Askr... It's not the same as my father's. I'd like to care for it the way my father did his."
       ],
       "Special": [
-        "You dare oppose me?!",
-        "Shut up and obey!",
-        "Impudent scum!",
-        "Quiet!"
+        "Gimme a break!",
+        "Outta my way!",
+        "You're dead!",
+        "SCRAM!"
       ],
       "Status": [
-        "Haha!",
-        "I am \u00dejazi, a proud j\u00f6tun warrior.",
-        "Hah! You thought you could stagger me with that subtle graze?",
-        "*spit* Impudent dvergar... Their place is to serve us and bring us something to feast on!",
-        "The queen is a coward, trembling at the sight of dvergar prancing around, playing soldier with their little toys.",
-        "For j\u00f6tnar, our strength is our virtue. Ha! We have no use for weaklings.",
-        "They'll see... I will defeat Ni\u00f0avellir. Then I shall take my rightful place on the throne.",
-        "You... I think I could make fine use of you as my subordinate."
+        "-",
+        "I am Mel\u00edai. I chose that name myself.",
+        "You... Try that again and I'll crush you!",
+        "You sure that's me from another world? What a dimwit.",
+        "I have no family, no friends, nothing worth remembering...",
+        "I'm sure my fighting probably looks unrefined to you. That's because I taught myself.",
+        "Askr... Father...",
+        "You're not my enemy, right? Then I think you and I are all right for now."
       ],
       "Map Select": [
-        "Who made you leader?",
-        "Faster.",
-        "Kill them all!"
+        "Humph.",
+        "Which way?",
+        "I'll handle this."
       ],
       "Conversation": false,
       "Duo Skill": false,
       "Back Unit Supporting": false,
       "resplendent": {}
     },
-    "short_name": "Rearmed \u00dejazi",
-    "SEARCH_NAME": "Rearmed \u00dejazi",
-    "DISPLAY_NAME": "<:Green_Axe:1124845885277343754>Rearmed \u00dejazi",
+    "short_name": " Mel\u00edai",
+    "SEARCH_NAME": " Mel\u00edai",
+    "DISPLAY_NAME": "<:Green_Beast:1124845912385138738> Mel\u00edai",
     "RANDOM_IGNORE": true,
     "alt": false,
     "reference": [],
     "prf": {
-      "": "arcanegiantaxe",
-      "eff": "arcanegiantaxe",
-      "atk": "arcanegiantaxe",
-      "spd": "arcanegiantaxe",
-      "def": "arcanegiantaxe",
-      "res": "arcanegiantaxe"
+      "": "wanderinghorn",
+      "eff": "wanderinghorn",
+      "atk": "wanderinghorn",
+      "spd": "wanderinghorn",
+      "def": "wanderinghorn",
+      "res": "wanderinghorn"
     }
   },
-  "ogier": {
-    "name": "Ogier",
-    "title": "Ostia's New Blade",
-    "description": "A mercenary hired by House Ostia. Even though his armor is substandard, he holds his head high in battle as a member of the heavy knights. Appears in Fire Emblem: The Binding Blade.",
-    "origin": "The Binding Blade",
-    "artist": "Naruse Uroko (\u9cf4\u702c\u3046\u308d\u3053)",
+  "dagdar": {
+    "name": "Dagdar",
+    "title": "Reformed Bandit",
+    "description": "A former leader of bandits who hid in Mount Violdrake. He changed his ways after meeting Eyvel and began to fight against the empire. Appears in Fire Emblem: Thracia 776.",
+    "origin": "Thracia 776",
+    "artist": "\u30c0\u30a4\u30a8\u30af\u30b9\u30c8",
     "move": "Infantry",
-    "weapon": "Sword",
-    "color": "Red",
+    "weapon": "Axe",
+    "color": "Green",
     "duel": false,
-    "id": "1170",
+    "id": "1269",
     "type": false,
-    "version": "8.11",
+    "version": "9.7",
     "duo": false,
     "harmonized": false,
     "emblem": false,
     "base": {
-      "hp": 20,
-      "atk": 14,
-      "spd": 10,
-      "def": 8,
-      "res": 5
+      "hp": 18,
+      "atk": 10,
+      "spd": 11,
+      "def": 12,
+      "res": 6
     },
     "growth": {
       "hp": 60,
-      "atk": 70,
-      "spd": 85,
-      "def": 65,
+      "atk": 90,
+      "spd": 55,
+      "def": 75,
       "res": 45
     },
     "superboon": [
       "atk",
       "res"
     ],
-    "superbane": [],
+    "superbane": [
+      "def"
+    ],
     "weapons": {
-      "Iron Sword": "1",
-      "Steel Sword": "2",
-      "Doubler Sword": "3",
-      "Doubler Sword+": "5"
+      "Iron Axe": "1",
+      "Steel Axe": "2",
+      "Reversal Axe": "3",
+      "Reversal Axe+": "5"
     },
     "assist": {},
     "special": {
-      "New Moon": "3",
-      "Luna": "4"
+      "Glowing Ember": "3",
+      "Ignis": "4"
     },
     "passive": {
       "A": {
-        "Spd/Res Ideal 1": "1",
-        "Spd/Res Ideal 2": "2",
-        "Spd/Res Ideal 3": "4"
+        "Bonus Doubler 1": "3",
+        "Bonus Doubler 2": "4",
+        "Bonus Doubler 3": "5"
       },
-      "B": {
-        "Close Call 1": "3",
-        "Close Call 2": "4",
-        "Close Call 3": "5"
+      "B": {},
+      "C": {
+        "Atk/Def Oath 1": "1",
+        "Atk/Def Oath 2": "2",
+        "Atk/Def Oath 3": "4"
       },
-      "C": {},
       "X": {}
     },
     "images": {
-      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/66/Ogier_Ostias_New_Blade_Face.webp/revision/latest?cb=20241115043857",
-      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f8/Ogier_Ostias_New_Blade_BtlFace_D.webp/revision/latest?cb=20241115043852",
-      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f0/Ogier_Ostias_New_Blade_BtlFace_C.webp/revision/latest?cb=20241115043847",
-      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d7/Ogier_Ostias_New_Blade_BtlFace.webp/revision/latest?cb=20241115043832"
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/57/Dagdar_Reformed_Bandit_Face.webp/revision/latest?cb=20250718050013",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/07/Dagdar_Reformed_Bandit_BtlFace_D.webp/revision/latest?cb=20250718050008",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ac/Dagdar_Reformed_Bandit_BtlFace_C.webp/revision/latest?cb=20250718050004",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/20/Dagdar_Reformed_Bandit_BtlFace.webp/revision/latest?cb=20250718045949"
     },
     "resplendent_images": false,
     "ALT_NAME": [
-      "Ostia's New Blade",
-      "Ogier: Ostia's New Blade",
-      "Base Ogier",
-      "Normal Ogier",
-      "Regular Ogier",
-      "ogier"
+      "Reformed Bandit",
+      "Dagdar: Reformed Bandit",
+      "dagdar"
     ],
     "HARD_ALT_NAME": [
-      "Ostia's New Blade",
-      "Ogier: Ostia's New Blade",
-      "Base Ogier",
-      "Normal Ogier",
-      "Regular Ogier",
-      "ogier"
+      "Reformed Bandit",
+      "Dagdar: Reformed Bandit",
+      "dagdar"
     ],
     "gender": "M",
     "rarity": 3,
-    "pool": "global",
-    "internal_id": "PID_\u30aa\u30fc\u30b8\u30a7",
-    "voice": "KENN",
+    "pool": "grail",
+    "internal_id": "PID_\u30c0\u30b0\u30c0",
+    "voice": "Byron Patrick",
     "resplendent": false,
     "resplendent_voice": false,
     "RANDOM_POOL": [
-      "elibe"
+      "jugdral"
     ],
-    "chibi": "fe6",
+    "chibi": "fe5",
     "quotes": {
       "Castle Hall": [
-        "I chose a lighter style of garb to make up for my inadequacy as a heavily armored knight.",
-        "I became a mercenary to feed my family back home.",
-        "I am honored that you called on a new recruit such as myself. I will do my best!",
-        "I'm going to run some laps so I can strengthen my hips and legs!",
-        "Yah! Hiyah! These practice swings help me to reinforce my basic sword skills."
+        "Against the imperial army, even Eyvel would feel threatened.",
+        "It's hard to believe the imperial army would return to such a backwater. They must have had a good reason.",
+        "No one wants to starve to death, but it happens daily in southern Thracia. Everyone is desperate to survive...",
+        "While I was off visiting Fiana, one of my men went back to being a bandit. He may be strong, but he's an idiot.",
+        "Not to worry. I'll be here to help you out from now on."
       ],
       "Visit": [
-        "It is a pleasure to finally meet you. I have heard wonderful things about you from [F]."
+        "Anyone up to no good around here? If so, send a message to Dagdar at Castle [F]!"
       ],
       "Level": [
-        "I'm able to focus very well right now! It's important to remember how to do this.",
-        "*sigh* Growth happens one step at a time...",
-        "For my brothers. For all my family... I must not falter!"
+        "Imagine, calling me a skirt-chasing, senile old man! Those are fighting words. I'll take every one of them!",
+        "I'll slow them down. You go ahead.",
+        "I guess I haven't got a choice. Worst case, I'll gather up my old comrades and stage an assault with them."
       ],
       "Summon": [
-        "I am Ogier of the knights of Ostia. I want to be useful to you all!"
+        "I'm Dagdar. I may not be able to take on Eyvel, but I've got no trouble keeping up with those youngsters!"
       ],
       "Learn Skill": [
-        "Are you sure I'm the right choice for this duty? I'll do my best to meet your expectations!"
+        "Got it! I'll show them!"
       ],
       "Confession": [
-        "My story is a boring one, you know. I was born in a typical village. We had nothing of note.\nI traveled all the way to Ostia to feed my brothers and parents. I had a sister who was close to my age.\nBut, it's the men who do the work in our village, so... When a girl is born into a poor home...\nShe was left in a distant town with only a few beautiful outfits and a hope for a good future.\nMy brothers and I did not begrudge my parents' choice. This way, none of us would starve.\nThank you for listening to my story until the end. I must remind myself, not even a god can save everyone..."
+        "I may not look it, but I was once a bandit. I led a massive group that made its home in Mount Violdrake.\nNone stood a chance against us. But, it wasn't right. Eyvel taught me that I was fighting the wrong people.\nThe imperial army's attack on Fiana stopped me on my way to Mount Violdrake, but I still plan to return.\nI will cultivate the arid lands and grow food for the people there. When their bellies are full, their hearts can rest.\nIt won't make up for my past wrongs, but I want to help the starving kids in Thracia. That is my true desire now."
       ],
       "Special": [
-        "I will not lose!",
-        "I can!",
-        "For the sake of all!",
-        "I will stand on my own!"
+        "Not ready to lose!",
+        "Quit boasting!",
+        "Come at me!",
+        "Time to fight it out."
       ],
       "Status": [
-        "Hm.",
-        "I am Ogier of the Ostian Knights.",
-        "Oh!? I apologize if I bumped into you. It was not intentional.",
-        "I would hate to lose an ally because I was not strong enough.",
-        "The act of fighting must always serve some purpose. For me, that purpose is to feed my family.",
-        "Saving everyone is impossible, even for a saint like Elimine.",
-        "I have to believe my sister is out there somewhere making a life for herself.",
-        "I will put in the effort necessary to acquire the skills I still lack."
+        "Huh...",
+        "I'm Dagdar. I'm no bandit... I've washed my hands of that life.",
+        "What do you think you're\u2014 Oh, uh...sorry if I scared ya.",
+        "How is Tanya? I expect she's pulling her weight around here.",
+        "Prince Leif is no coward.",
+        "Not to worry. I've got no trouble keeping up with those youngsters!",
+        "Eyvel... You're really something... Even a seasoned fighter like me is no match for you.",
+        "From now on, you can count on me!"
       ],
       "Map Select": [
-        "Yes.",
-        "What should I do?",
-        "I will go!"
+        "Aye.",
+        "Got no choice.",
+        "Can't complain."
       ],
       "Conversation": false,
       "Duo Skill": false,
       "Back Unit Supporting": false,
       "resplendent": {}
     },
-    "short_name": "Ogier",
-    "SEARCH_NAME": "Ogier",
-    "DISPLAY_NAME": "<:Red_Sword:1124846201070698536>Ogier",
+    "short_name": " Dagdar",
+    "SEARCH_NAME": " Dagdar",
+    "DISPLAY_NAME": "<:Green_Axe:1124845885277343754> Dagdar",
     "RANDOM_IGNORE": true,
     "alt": false,
     "reference": [],
     "prf": {
-      "": "doublersword",
-      "eff": "doublersword",
-      "atk": "doublersword",
-      "spd": "doublersword",
-      "def": "doublersword",
-      "res": "doublersword"
+      "": "reversalaxe",
+      "eff": "reversalaxe",
+      "atk": "reversalaxe",
+      "spd": "reversalaxe",
+      "def": "reversalaxe",
+      "res": "reversalaxe"
     }
   }
 }
