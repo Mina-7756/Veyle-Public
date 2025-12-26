@@ -1,4 +1,5 @@
-discord.py==2.2.2
-lupa==1.14.1
+# these are needed to run the bot, but not to use the webscraper
+discord.py~=2.5.2
+lupa
 python-dotenv
 unidecode

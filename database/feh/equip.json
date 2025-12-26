@@ -23768,13 +23768,6 @@
     },
     "refine": false
   },
-  "pjalfi": {
-    "name": "\u00dej\u00e1lfi",
-    "bonus": {
-      "atk": 17
-    },
-    "refine": false
-  },
   "unityblooms": {
     "name": "Unity Blooms+ (Unrefined)",
     "bonus": {
@@ -24040,7 +24033,7 @@
     },
     "refine": false
   },
-  "banshee\u03b8": {
+  "bansheeth": {
     "name": "Banshee \u0398",
     "bonus": {
       "atk": 14

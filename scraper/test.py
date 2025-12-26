@@ -9,8 +9,8 @@ obj = {}
 file =  './sk.json'
 
 
-#skill_scrape.upgrade_sp('Brutal Shell+')
-#skill_scrape.upgrade_passive('Worldbreaker+')
+#skill_scrape.upgrade_sp('Dragon\'s Dance II')
+#skill_scrape.upgrade_passive('Duality+')
 
 with open(file, 'w') as fp:
     json.dump(obj, fp)
@@ -18,32 +18,21 @@ with open(file, 'w') as fp:
 
 
 units = [
-"Lilina: Brilliant Flame",
-"Zeiss: Ebon Bolt",
-"Bors: Ostia's Bastion",
-"Elffin: Truth Beholden",
-"Þjazi: Ruthless Jötun",
-"Ogier: Ostia's New Blade"
-
+    "Soren: Isolated Strategist",
+    "Sharena: Borrowed Divinity",
+    "Stefan: No-Man's-Blade",
+    "Elincia: Hearts of Purity",
+    "Boyd: Intrepid Warrior",
+    "Gromell: Bolt Axe General"
 ]
 
 
 
-#bj = {}
+alts = []  # 'None' (as in null) uses defaults such as "normal" and "regular". use [] for no alts. maybe this is unintuitive.
+#alts = ["Winter", "Christmas", "W"]
+
+version = None  # will calculate the book & chapter the game is currently on when this is run
+#version = "9.0"
 
 for i in range(0, len(units)):
-    Webscraper.scrape_page(f"/wiki/{units[i]}")
-    
-
-#with open(file, 'w') as fp:
-    #json.dump(obj, fp)
-
-
-
-
-
-    
-  
-
-
- 
+    Webscraper.scrape_page(f"/wiki/{units[i]}", provided_alts=alts, version=version)

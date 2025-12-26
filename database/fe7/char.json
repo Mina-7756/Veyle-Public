@@ -2027,7 +2027,8 @@
         "affinity": "ice",
         "note": false,
         "promo": [],
-        "alt": [],
+        "alt": [ 
+        ],
         "growth": {
             "hp": 85,
             "atk": 5,

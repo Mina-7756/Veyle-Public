@@ -82,5 +82,5 @@ def main(mainkey):
 
 
 
-main('thorr')
-main('otr')
+main('veronica5')
+main('askr')

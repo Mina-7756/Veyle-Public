@@ -12,6 +12,7 @@ load_dotenv()
 @maji.commands.classic("sync")
 async def sync(ctx):
     if ctx.author.id != client.owner:
+        print(f"Sync requested by {ctx.author.id}, this does not match {client.owner}. Denying.")
         return
         
     await client.maji.sync(guild=ctx.src.guild.id)
@@ -22,6 +23,7 @@ async def sync(ctx):
 @maji.commands.classic("exit")
 async def exit(ctx):
     if ctx.author.id != client.owner:
+        print(f"Exit requested by {ctx.author.id}, this does not match {client.owner}. Denying.")
         return
     
     print("Shutting down...")
@@ -138,6 +140,8 @@ async def ninian(ctx):
 
 fe6.special["ninian"] = ninian
 
+fe6.special["you"] = ninian
+
 # lorenz
 """
 @maji.commands.classic("fe3")
@@ -204,10 +208,18 @@ async def remix(ctx):
     
     await embed.send(ctx)
 
+@maji.commands.classic("glock")
+async def glock(ctx):
+    embed = maji.Embed()
+    
+    embed.attach("image", "database/EpicGun.gif")
+    
+    await embed.send(ctx)
+
 # help command
 @maji.commands.classic("help")
 async def help_command(ctx):
-    embed = maji.Embed(title = "Veyle Bot")
+    embed = maji.Embed(title = "Ninian Bot")
     
     def read(txt):
         with open(txt, "r", encoding="utf-8" ) as f:

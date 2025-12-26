@@ -1,15 +1,20 @@
-import discord, random
+import discord, os, random
 from discord.ext import tasks
 
-OWNER_ID = 611005635223617577
-
 random_status = [
-    "Taller than Edelgard",
-    "Try out compare! @Veyle fe4 lewyn!ced, lewyn!arthur 14",
-    "Cipher cards look pretty cool: @Veyle cipher",
-    "Have you seen my sister?",
-    "@Veyle calendar",
-    "@Veyle legendary"
+    #"It's not like he'll miss a 98%, right?",
+    "A birthday can be a birthweek.",
+    "Have you seen my brother?",
+    "Try out compare! @Ninian fe4 lewyn!ced, lewyn!arthur 14",
+    "Cipher cards look pretty cool: @Ninian cipher",
+    "Have you seen my brother?",
+    "@Ninian calendar",
+    "@Ninian legendary"
+    # old joke statuses stolen from https://github.com/izumi-niche/OifeyBot/blob/main/client.py
+    #"Don't believe in the liberal media: FE3 is not real",
+    "90% of summoners quit right before they pull their favorite character",
+    #"It would be pretty cool if they added marth to fortnite ngl",
+    #"Smash Bros is old and boring, they should start adding FE characters to Fortnite instead"
 ]
 
 discord.utils.setup_logging()
@@ -25,7 +30,7 @@ class Oifey(discord.AutoShardedClient):
         self.debug = True
         self.maji = None
         
-        self.owner = OWNER_ID
+        self.owner = int(os.getenv('OWNER_ID'))
 
     async def on_ready(self) -> None:
         print(f"Logged in as {self.user} {self.user.id}!")
